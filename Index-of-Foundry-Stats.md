@@ -20,7 +20,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * data.axioms.spirit
 * data.axioms.tech
 * data.other.possibilities
-* data.skills.airVehicles.value                                       <<-- for all skills, you can also modify data.skills.[yourSkillHere].adds
+* data.skills.airVehicles.value    <<--------------------- for all skills, you can also modify data.skills.[yourSkillHere].adds
 * data.skills.alteration.value
 * data.skills.apportation.value
 * data.skills.beastRiding.value
