@@ -1,6 +1,6 @@
 (NOTE: currently, you _cannot_ modify effects in an item once it is embedded in an actor. Item modifications must be made before you drag them onto an actor.)
 
-The following stats should be modifiable through the Effects tabs for items and actors:
+The following stats are modifiable through the Effects tabs for items and actors:
 * data.shock.max
 * data.shock.value
 * data.wounds.max
