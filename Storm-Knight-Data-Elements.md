@@ -15,6 +15,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * data.other.toughness
 * data.other.armor
 * data.other.cosm
+* data.other.fatigue
 * data.axioms.magic
 * data.axioms.social
 * data.axioms.spirit
