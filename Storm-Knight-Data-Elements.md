@@ -60,6 +60,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * data.skills.unarmedCombat.value
 * data.skills.waterVehicles.value
 * data.skills.willpower.value
+* data.skills.[yourSkillHere].isFav (set to 0 for not favored and 1 for favored)
 * data.xp.unspent
 * data.xp.earned
 * data.fatigue
