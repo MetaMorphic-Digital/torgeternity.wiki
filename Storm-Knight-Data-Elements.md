@@ -63,7 +63,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * data.skills.[yourSkillHere].isFav (set to 0 for not favored and 1 for favored)
 * data.xp.unspent
 * data.xp.earned
-* data.fatigue
+* data.other.fatigue
 * data.dodgeDefense
 * data.meleeWeaponsDefense
 * data.unarmedCombatDefense
