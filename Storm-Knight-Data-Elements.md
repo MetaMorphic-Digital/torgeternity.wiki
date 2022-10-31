@@ -72,4 +72,4 @@ The following stats are modifiable through the Effects tabs for items and actors
 * system.tauntDefense
 * system.trickDefense
 
-* please note, that pre-V10 the data model was: data.(something) instead of system.(something)
+please note, that pre-V10 the data model was: data.(something) instead of system.(something)
