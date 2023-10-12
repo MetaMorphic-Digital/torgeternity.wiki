@@ -75,6 +75,7 @@ If damage adjustement is needed (soak, reduce or ignore shock for example) you c
 ### ``Soak damage``
 Makes a Reality skill roll, gives the result of Soaking in ChatNote, then you can right-click the Apply damage and modify the values.
 ***
-No more directly possible, if necessary, will create a way to do it (like for defenses)
-* ~~system.other.move~~ computed from modified dex
-* ~~system.other.run~~
+## Movement
+Movement and Run can be altered with these 2 Elements:
+* system.other.moveMod
+* system.other.runMod
