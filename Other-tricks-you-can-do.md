@@ -1,0 +1,35 @@
+# Modifying drag & drop skill macros 
+### __(available from v3.7.0 onwards)__
+If you drag & drop a skill into the macro bar, you can have a quick access to this particular roll.
+
+
+However, you can, if you want to, give the macro a standard Difficulty Number by adding a parameter to the macro. 
+
+Normally, the one line in the macro will look like that:
+
+```js
+game.torgeternity.rollSkillMacro("survival", "mind", false);
+```
+
+This is how you'll find it if you open the macro editor window on your dragged out macro.
+
+To add a difficulty, it needs another parameter. This can look like that:
+
+```js
+game.torgeternity.rollSkillMacro("survival", "mind", false, "hard");
+```
+
+From now on, if you click the macro, "Hard (14)" will be automatically assigned. 
+
+You have the options of the following DNs:
+
+- veryEasy
+- easy
+- standard (for standard, you don't have to add anything- standard is, well, standard)
+- challgening
+- hard
+- veryHard
+- heroic
+- nearImpossible
+
+You have to put these words into quotation marks and you need to use exactly this syntax.
