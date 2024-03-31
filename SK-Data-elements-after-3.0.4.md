@@ -54,7 +54,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * system.passengers
 * system.topSpedd.kph
 * system.maneuver
-* system.toughness
+* system.toughness (on or after 3.7.0, it's system.other.toughness)
 * system.armor
 
 # New chat cards
