@@ -45,7 +45,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * system.axioms.social
 * system.axioms.spirit
 * system.axioms.tech
-* system.other.possibilities
+* system.other.possibilities.possMod
 * system.xp.unspent
 * system.xp.earned
 * system.unarmedDamageMod (used with the base interaction attack beside the 4 others, for others attacks/items based on unarmed skill, fill the sheet values)
