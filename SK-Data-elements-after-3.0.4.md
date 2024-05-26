@@ -12,12 +12,19 @@ The following stats are modifiable through the Effects tabs for items and actors
 * system.skills.airVehicles.isFav
 * etc
 
-## Attributes
+## Attributes (before 3.8.0)
 * system.attributes.charisma
 * system.attributes.dexterity
 * system.attributes.mind
 * system.attributes.spirit
 * system.attributes.strength
+
+## Attributes (after 3.8.0)
+* system.attributes.charisma.value
+* system.attributes.dexterity.value
+* system.attributes.mind.value
+* system.attributes.spirit.value
+* system.attributes.strength.value
 
 ### For all attributes you can set Favored (example)
 * system.attributes.mindIsFav (Override to 1 for favored)
