@@ -7,6 +7,10 @@ The following stats are modifiable through the Effects tabs for items and actors
 
 ## Skills (modified for computation with modified attributes)
 * system.skills.[yourSkillHere].adds (example **.alteration.**, or **.waterVehicles.**)
+ - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
+   - system.skills.(skillname).unskilledUse
+   - Change mode: Override
+   - Effect value: 1
 * system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
 * system.skills.airVehicles.adds
 * system.skills.airVehicles.isFav
