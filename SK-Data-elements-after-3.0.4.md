@@ -7,7 +7,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 
 ## Skills (modified for computation with modified attributes)
 * system.skills.[yourSkillHere].adds (example **.alteration.**, or **.waterVehicles.**)
-* system.skills.[yourSkillHere].isFav (Override to 0 for not favored and 1 for favored)
+* system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
 * system.skills.airVehicles.adds
 * system.skills.airVehicles.isFav
 * etc
