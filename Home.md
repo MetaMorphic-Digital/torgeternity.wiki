@@ -2,14 +2,14 @@ Welcome to the torgeternity wiki!
 
 [[Drama Cards]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/Inline-Enrichers
+[[Inline Enrichers]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/Item-Traits
+[[Item Traits]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/Using-your-own-Cosms
+[[Using your own Cosms]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/SK-Data-elements-after-3.0.4 (possibly out-of-date)
+[[SK Data elements after 3.0.4]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/Storm-Knight-Data-Elements (possibly out-of-date)
+[[Storm Knight Data Elements]]
 
-https://github.com/MetaMorphic-Digital/torgeternity/wiki/Other-tricks-you-can-do (possibly out-of-date)
+[[Other tricks you can do]]
