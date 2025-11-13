@@ -26,7 +26,7 @@ You have the options of the following DNs:
 - veryEasy
 - easy
 - standard (for standard, you don't have to add anything- standard is, well, standard)
-- challgening
+- challenging
 - hard
 - veryHard
 - heroic
