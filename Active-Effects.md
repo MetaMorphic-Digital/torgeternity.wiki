@@ -1,0 +1,21 @@
+Torg Eternity uses Foundry's Active Effects system to modify an Actor based on the owned Items.
+
+## Torg Specific Settings
+
+The following settings will apply when the Item (e.g. weapon or spell) containing the AE is used in an attack.
+
+- `Apply Effect on Attack` - this AE is transferred to the Target on a successful attack.
+- `Apply Effect on Outcome` - this AE will only be considered if the skill check/attack has a particular Outcome (mishap, failure, standard, good, outstanding).
+- `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
+- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence trait
+
+## Special Attribute Keys
+
+- `test.damage` (number) will modify the damage inflicted by the Item with this AE.
+- `test.weaponAP` (number) will modify the AP of the Item with this AE.
+
+## Examples
+
+`Holy Water Shells` should have an AE with:
+- `test.damage` set to '2'
+- `Apply if Defend Trait` set to `Supernatural Evil`
