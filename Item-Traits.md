@@ -72,4 +72,4 @@ When attack damage is of the appropriate type then this trait will add to the Ar
 When the attack damage is of the appropriate type then this trait will add to the Defense rating of the defender.
 
 ### supernaturalEvil
-This will be used for those weapons which have an additional effect vs Supernatural Evil creatures.
+This trait can be be set on Items (e.g. Undead Perk) attached to threats to indicate that they are Supernatural Evil (AEs can then trigger based on this trait being present on the target).
