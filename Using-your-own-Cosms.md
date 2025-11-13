@@ -16,7 +16,7 @@ You will need to set up the translations and CSS appropriately (e.g. search for 
 
 - LANG: `torgeternity.cosmDecks.COSM`, `torgeternity.cosms.COSM`, `torgeternity.cosms.COSMPossLink`, `torgeternity.cosms.COSMPossLink2`
 
-Update game setting `('torgeternity', 'deckSetting')` with your own decks for your own realms (settings.js)
+Update game setting `('torgeternity', 'deckSetting')` with your own decks for your own realms (see `settings.js`)
 
 Note that when dragging a Threat actor onto the scene, if the the token image path start with `systems/torgeternity/images/characters/threat` then it will get renamed to `systems/torgeternity/images/characters/threat-{cosm}`
 
