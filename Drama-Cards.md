@@ -17,7 +17,7 @@ The **"H:"** or **"V:"** button indicates the conflict line entry for that facti
 A GM can click on the tick box on the combatant line to end that actor's turn.
 A Player can click on the "End Turn" button at the bottom of the Combat Tracker to end their turn.
 
-A GM must press the conflict button in the Combat Tracker to tell the game system to provide the following automation.
+A GM must press the **conflict button** in the Combat Tracker to tell the game system to provide the following automation.
 
 ## Advantages
 
@@ -34,7 +34,7 @@ GM presses the Inspiration button, and all actors of that faction **immediately*
 ### Up ✓
 *"An Up result gives each character on that side an additional roll. Add this to the first roll (and roll again if a 10 or 20 comes up as usual). Ups are rare and very powerful—use them to pull off epic attacks and Multi-Actions. Note that Up results are not Possibilities, so there’s no guarantee that the second die is a minimum of 10."*
 
-After a Test Check is performed, use the **Up** button in the chat card to roll the Up dice. If the hero/villain faction has UP on the conflict line then the button will be highlighted.
+After a Test Check is performed, use the **Up** button in the chat card to roll the Up dice. If the hero/villain faction has UP on the conflict line then the button will be highlighted for that faction.
 
 ## Disadvantages
 
@@ -48,7 +48,7 @@ The "play card" button is enabled again when the GM presses the **NEW** or **KEE
 ### Fatigued ✓
 *"Fatigue inflicts two points of Shock to every character on the afflicted side at the end of their turn. This represents exhaustion, fear, stress, bleeding or minor injuries that happen between more serious attacks. Some types of armor and equipment might increase the amount of Shock damage caused by a Fatigue result as well."*
 
-When each actor ends their turn they will automatically suffer the amount of shock shown in the **Fatigue** box on their Actor sheet (default 2).
+When each actor **ends their turn** they will automatically suffer the amount of shock shown in the **Fatigue** box on their Actor sheet (default 2).
 
 ### Setback ✕
 *"Setbacks represent bad luck or wavering morale for the affected side. The Game Master should figure out a likely and unfortunate turn of events. Perhaps reinforcements for the other side show up or an environmental situation causes danger. If the GM doesn’t have something prepared, those who are Setback lose their next turn— they hesitate, are distracted, or are otherwise delayed."*
@@ -58,12 +58,12 @@ No automation - the GM will just have to do some work!
 ### Stymied ✓
 *"Everyone on this side becomes Stymied (−2 to all tests) until the end of their next turn."*
 
-The GM presses the button, and all members of that faction are immediately given the **Stymied** condition which will last until the end of their turn. (If the actor is already Stymied then they will become **Very Stymied**).
+The **GM presses the button**, and all members of that faction are immediately given the **Stymied** condition which will last until the end of their turn. (If the actor is already Stymied then they will become **Very Stymied**).
 
 ### Surge ✓
 *"Everyone on this side must check for Contradictions"*
 
-The GM presses the button and a Chat Card will be generated indicating the Disconnection chance for each Stormknight.
+The **GM presses the button** and a Chat Card will be generated indicating the Disconnection chance for each Stormknight.
 
 <img width="363" height="200" alt="image-drama-surge" src="https://github.com/user-attachments/assets/139f060b-a688-4609-a96c-567821ea7cba" />
 
