@@ -12,7 +12,7 @@ The hook `torgSetupCosms(config)` can be used to modify the available cosms (con
 
 You will need to set up the translations and CSS appropriately (e.g. search for livingLand in existing .css and lang/en.json files and copy accordingly)
 
-- CSS: `#scene-navigation .cosm-card .{cosmname} {background-image: url('path to cosm tent') }`
+- CSS: `#scene-navigation .cosm-card .{cosm} {background-image: url('path to cosm tent') }`
 
 - LANG: `torgeternity.cosmDecks.{cosm}`, `torgeternity.cosms.{cosm}`, `torgeternity.cosms.{cosm}PossLink`, `torgeternity.cosms.{cosm}PossLink2`
 
