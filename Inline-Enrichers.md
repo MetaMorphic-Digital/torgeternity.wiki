@@ -3,7 +3,9 @@ The following inline enrichers can be added to Journal Entries or Text macros to
 All enrichers follow the standard Foundry syntax of `@Check[parameters]{optional label}` (the `{label}` is optional, and if omitted the `parameters` will be formatted appropriately by the inline enricher).
 
 The following enrichers will apply to the player's currently selected (not targeted) tokens on the scene - or the player's configured actor if no tokens are currently selected.
-![[image-inline-enrichers.png]]
+
+<img width="435" height="331" alt="image-inline-enrichers" src="https://github.com/user-attachments/assets/ec1aa399-90b8-42aa-9b1e-e1dfc2742dfb" />
+
 # @Check[...]
 Perform a Test of a specific skill/attribute/other with a known difficulty number (dn). One or more skills/attributes can be put into a single check, allowing the player to choose which test to perform.
 
