@@ -28,7 +28,8 @@ GM presses the Inspiration button, and all actors of that faction **immediately*
 ### Up ✓
 *"An Up result gives each character on that side an additional roll. Add this to the first roll (and roll again if a 10 or 20 comes up as usual). Ups are rare and very powerful—use them to pull off epic attacks and Multi-Actions. Note that Up results are not Possibilities, so there’s no guarantee that the second die is a minimum of 10."*
 
-After a Test Check is performed, use the **Up** button in the chat card to roll the Up dice. If the hero/villain faction does not have UP on the conflict line then the button will not appear.
+After a Test Check is performed, use the **Up** button in the chat card to roll the Up dice. If the hero/villain faction has UP on the conflict line then the button will be highlighted.
+
 ## Disadvantages
 ### Confused ✓
 *"Players may not use cards from their pools (see The Action Pool, below) during the round. They may still gain Destiny cards from Approved Actions or place them into their pool normally."*
