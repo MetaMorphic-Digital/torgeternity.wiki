@@ -1,6 +1,6 @@
 Welcome to the torgeternity wiki!
 
-[[https://github.com/MetaMorphic-Digital/torgeternity/wiki/Drama-Cards]]
+[[Drama Cards]]
 
 https://github.com/MetaMorphic-Digital/torgeternity/wiki/Inline-Enrichers
 
