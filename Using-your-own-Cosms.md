@@ -10,11 +10,11 @@ The hook `torgSetupCosms(config)` can be used to modify the available cosms (con
 
 - `config.cosmPossyLargeIcons[cosm]` - full path to icon for Cosm Possibilties dialog (see `config.js`)
 
-You will need to set up the translations and CSS appropriately (e.g. search for livingLand in existing .css and lang/en.json files and copy accordingly)
+You will need to set up the translations and CSS appropriately (e.g. search for livingLand in existing .css and lang/en.json files and copy accordingly) (replace "COSM" in the following with the key for each of your custom cosms).
 
-- CSS: `#scene-navigation .cosm-card .{cosm} {background-image: url('path to cosm tent') }`
+- CSS: `#scene-navigation .cosm-card .COSM {background-image: url('path to cosm tent img') }`
 
-- LANG: `torgeternity.cosmDecks.{cosm}`, `torgeternity.cosms.{cosm}`, `torgeternity.cosms.{cosm}PossLink`, `torgeternity.cosms.{cosm}PossLink2`
+- LANG: `torgeternity.cosmDecks.COSM`, `torgeternity.cosms.COSM`, `torgeternity.cosms.COSMPossLink`, `torgeternity.cosms.COSMPossLink2`
 
 Update game setting `('torgeternity', 'deckSetting')` with your own decks for your own realms (settings.js)
 
