@@ -21,31 +21,31 @@ A GM must press the **conflict button** in the Combat Tracker to tell the game s
 
 ## Advantages
 
-### Flurry ✓
+### Flurry
 *"The heroes or villains get an extra turn this round. All characters on the side with Flurry take their normal actions, then everyone gets another complete turn. The additional movement doesn’t mean the character is super fast—it might just mean he took action while others hesitated."*
 
 Press the **Keep** button at the bottom of the Combat Tracker to initiate a new turn without drawing a new Drama card.
 
-### Inspiration ✓
+### Inspiration
 *"All the characters on this side immediately recover 2 Shock. Unconscious individuals wake up as part of this recovery."*
 
 GM presses the Inspiration button, and all actors of that faction **immediately** recover 2 shock.
 
-### Up ✓
+### Up
 *"An Up result gives each character on that side an additional roll. Add this to the first roll (and roll again if a 10 or 20 comes up as usual). Ups are rare and very powerful—use them to pull off epic attacks and Multi-Actions. Note that Up results are not Possibilities, so there’s no guarantee that the second die is a minimum of 10."*
 
 After a Test Check is performed, use the **Up** button in the chat card to roll the Up dice. If the hero/villain faction has UP on the conflict line then the button will be highlighted for that faction.
 
 ## Disadvantages
 
-### Confused ✓
+### Confused
 *"Players may not use cards from their pools (see The Action Pool, below) during the round. They may still gain Destiny cards from Approved Actions or place them into their pool normally."*
 
 The "play card" button in the Player's Hand is disabled for the Heroes.
 
 The "play card" button is enabled again when the GM presses the **NEW** or **KEEP** buttons.
 
-### Fatigued ✓
+### Fatigued
 *"Fatigue inflicts two points of Shock to every character on the afflicted side at the end of their turn. This represents exhaustion, fear, stress, bleeding or minor injuries that happen between more serious attacks. Some types of armor and equipment might increase the amount of Shock damage caused by a Fatigue result as well."*
 
 When each actor **ends their turn** they will automatically suffer the amount of shock shown in the **Fatigue** box on their Actor sheet (default 2).
@@ -55,12 +55,12 @@ When each actor **ends their turn** they will automatically suffer the amount of
 
 No automation - the GM will just have to do some work!
 
-### Stymied ✓
+### Stymied
 *"Everyone on this side becomes Stymied (−2 to all tests) until the end of their next turn."*
 
 The **GM presses the button**, and all members of that faction are immediately given the **Stymied** condition which will last until the end of their turn. (If the actor is already Stymied then they will become **Very Stymied**).
 
-### Surge ✓
+### Surge
 *"Everyone on this side must check for Contradictions"*
 
 The **GM presses the button** and a Chat Card will be generated indicating the Disconnection chance for each Stormknight.
