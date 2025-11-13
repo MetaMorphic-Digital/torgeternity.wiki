@@ -29,13 +29,13 @@ When a bonus die is rolled, the trademark rule is applied.
 ### unwieldy
 On a miss, an additional message and a **Vulnerable** button are added to the chat card. (The vulnerable button will affect the attacker.)
 
-### Ignore Shock
+### ignoreShock
 Any calculated shock is ignored (e.g. Relentless threats).
 
-### Ignore Wounds
+### ignoreWounds
 Any calculated wounds is ignored (e.g. Taser weapon).
 
-### Dazing
+### dazing
 If at least one wound is inflicted in an attack, one of the wounds is converted into 3 shock.
 
 # Future Possible Automation
