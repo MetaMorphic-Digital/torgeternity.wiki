@@ -8,6 +8,8 @@ Welcome to the torgeternity wiki!
 
 [[Using your own Cosms]]
 
+[[Active Effects]]
+
 [[SK Data elements after 3.0.4]]
 
 [[Storm Knight Data Elements]]
