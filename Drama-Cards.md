@@ -1,5 +1,7 @@
 The current Drama Card is displayed at the top of the Combat Tracker
-![[image-drama-card.png]]
+
+<img width="375" height="366" alt="image-drama-card" src="https://github.com/user-attachments/assets/001d0c35-39d9-40a6-bb24-7cbdb17b34cf" />
+
 Below the image of the card is the information from the card.
 
 # Approved Actions
@@ -49,5 +51,7 @@ The GM presses the button, and all members of that faction are immediately given
 *"Everyone on this side must check for Contradictions"*
 
 The GM presses the button and a Chat Card will be generated indicating the Disconnection chance for each Stormknight.
-![[image-drama-surge.png]]
+
+<img width="363" height="200" alt="image-drama-surge" src="https://github.com/user-attachments/assets/139f060b-a688-4609-a96c-567821ea7cba" />
+
 Each player can click on the displayed dice roll in order to test for Disconnection.
