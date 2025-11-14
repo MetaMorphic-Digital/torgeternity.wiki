@@ -1,0 +1,1 @@
+Torg Eternity adds an additional tab to core Foundry's [scenes](https://foundryvtt.com/article/scenes/) config dialog.
