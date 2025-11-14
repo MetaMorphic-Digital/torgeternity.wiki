@@ -8,4 +8,4 @@ The nature of the region is defined as one of: dominant, mixed, pure.
 
 Unless the region is pure, a second cosm can be defined for the scene.
 
-The configured cosms are used to determine which table tents are available from the scene navigation panel, as well as defining the axioms which will be checked when checking for disconnection.
+The configured cosms are used to determine which table tents are available from the scene navigation panel, as well as defining the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card.
