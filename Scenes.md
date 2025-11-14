@@ -8,6 +8,8 @@ The nature of the region is defined as one of: dominant, mixed, pure.
 
 Unless the region is pure, a second cosm can be defined for the scene.
 
-The configured cosms are used to determine which table tents are available from the scene navigation panel, as well as defining the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card.
+The configured cosms are used to determine which table tents are available from the scene navigation panel.
+
+The configured cosms define the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card, as well as defining which equipment/abilities can be used while the Actor is disconnected.
 
 The configured cosms also determine whether a second Possibility can be spent on a skill check.  (these can be configured by changing `CONFIG.torgeternity.actionLawCosms`)
