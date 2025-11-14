@@ -12,4 +12,4 @@ The configured cosms are used to determine which table tents are available from 
 
 The configured cosms define the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card, as well as defining which equipment/abilities can be used while the Actor is disconnected. (In a **Mixed** zone, the axioms are the higher from either zone.)
 
-The configured cosms also determine whether a second Possibility can be spent on a skill check.  (these can be configured by changing `CONFIG.torgeternity.actionLawCosms`)
+The configured cosms also determine whether a second Possibility can be spent on a skill check, such as allowed by the **Law of Action** in the Nile Empire.  (these can be configured by changing `CONFIG.torgeternity.actionLawCosms`)
