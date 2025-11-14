@@ -10,6 +10,8 @@ Welcome to the torgeternity wiki!
 
 [[Active Effects]]
 
+[[Scenes]]
+
 [[SK Data elements after 3.0.4]]
 
 [[Storm Knight Data Elements]]
