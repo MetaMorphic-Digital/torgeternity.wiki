@@ -1,3 +1,5 @@
+_(legacy information)_
+
 # If you're using v 3.0.4 of the system or higher, this site is out of date! Please look [here](https://github.com/gmmatt/torgeternity/wiki/SK-Data-elements-after-3.0.4)
 
 (NOTE: currently, you _cannot_ modify effects in an item once it is embedded in an actor. Item modifications must be made before you drag them onto an actor.)
