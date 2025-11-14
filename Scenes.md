@@ -2,11 +2,11 @@ Torg Eternity adds an additional tab to core Foundry's [scenes](https://foundryv
 
 <img width="563" height="200" alt="image" src="https://github.com/user-attachments/assets/547a8a9b-04bf-4f33-9ab3-7278302f92f0" />
 
-The "Cosm" tab is used to configure which cosm(s) are active in the scene (zone).
+The "Cosm" tab is used to configure the cosms which are relevant to the zone represented by this zone.
 
-The nature of the zone is defined as one of: dominant, mixed, pure.
+The nature of the zone is defined as one of: Dominant, Mixed, Pure.
 
-Unless the zone is pure, a second cosm can be defined for the zone.
+Unless the zone is Pure, a second cosm can be defined for the zone.
 
 The configured cosms are used to determine which table tents are available from the scene navigation panel.
 
