@@ -1,16 +1,16 @@
 Welcome to the torgeternity wiki!
 
+[[Scenes]]
+
 [[Drama Cards]]
+
+[[Active Effects]]
 
 [[Inline Enrichers]]
 
 [[Item Traits]]
 
 [[Using your own Cosms]]
-
-[[Active Effects]]
-
-[[Scenes]]
 
 [[SK Data elements after 3.0.4]]
 
