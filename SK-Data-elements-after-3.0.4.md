@@ -1,3 +1,5 @@
+_(Legacy information)_
+
 (NOTE: currently, you _cannot_ modify effects in an item once it is embedded in an actor. Item modifications must be made before you drag them onto an actor. But you can modify the effect transferred by the item on the character, it won't update the item's effect)<br>
 (One thing important is that when you change a value on a sheet (attribute/adds increase by spending xp for example), **disable** any effects potentially affecting it, or nothing would really change.)
 
