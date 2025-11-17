@@ -25,7 +25,7 @@ Note that when dragging a Threat actor onto the scene, if the the token image pa
 Search for `livingLand` in torgeternity.css, en.json and the *.js files to see what needs customising in your own code.
 
 ## Example
-Using the following in your own module (called "mymodule" in the below code):
+Using the following in your own module (called "my-torg-cosms" in the below code):
 
 ```js
 Hooks.on('torgSetupCosms', (config) => {
@@ -46,9 +46,9 @@ Hooks.on('torgSetupCosms', (config) => {
 
   // Assign an icon for each cosm to appear in the Possibility selection dialog
   // Assign an icon for each cosm to appear on hover in the Possibility selection dialog
-  Object.keys(torgeternity.axiomByCosm).forEach(cosm => {
-    config.cosmPossyIcons[cosm]      = `modules/mymodule/images/small_possy_${cosm}.webp`;
-    config.cosmPossyLargeIcons[cosm] = `modules/mymodule/images/large_possy_${cosm}.webp`;
+  Object.keys(config.axiomByCosm).forEach(cosm => {
+    config.cosmPossyIcons[cosm]      = `modules/my-torg-cosms/images/small_possy_${cosm}.png`;
+    config.cosmPossyLargeIcons[cosm] = `modules/my-torg-cosms/images/large_possy_${cosm}.png`;
   })
 })
 ```
@@ -76,12 +76,21 @@ A language file:
 
 A CSS style file, to show the cosm tent on hovering in the scene navigation:
 ```css
-#scene-navigation .cosm-card {
+#scene-navigation .cosm-icone {
   &.planetMars {
-    background-image: url(../images/cosm_tent_planetMars.webp);
+    background-image: url(images/cosm_icon_planetMars.png);
   }
   &.planetVenus {
-    background-image: url(../images/cosm_tent_planetVenus.webp);
+    background-image: url(images/cosm_icon_planetVenus.png);
+  }
+}
+
+#scene-navigation .cosm-card {
+  &.planetMars {
+    background-image: url(images/cosm_tent_planetMars.png);
+  }
+  &.planetVenus {
+    background-image: url(images/cosm_tent_planetVenus.png);
   }
 }
 ```
