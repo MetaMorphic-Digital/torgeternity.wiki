@@ -74,7 +74,7 @@ A language file:
 }
 ```
 
-A CSS style file, to show the cosm tent on hovering in the scene navigation:
+A CSS style file, to define the images to use for the Scene icons and the Scene cosm tents in the scene navigation:
 ```css
 #scene-navigation .cosm-icone {
   &.planetMars {
