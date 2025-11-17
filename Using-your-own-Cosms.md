@@ -18,7 +18,7 @@ You will need to set up the translations and CSS appropriately (e.g. search for 
 
 (cosmPossLink is the UUID of a page to open when the cosm name is clicked in the Possibility dialog.)
 
-Update game setting `('torgeternity', 'deckSetting')` with your own decks for your own realms (see `settings.js`)
+You will want to rename the relevant **Cosm Decks** to match your new cosms (or provide your own cosm decks).
 
 Note that when dragging a Threat actor onto the scene, if the the token image path start with `systems/torgeternity/images/characters/threat` then it will get renamed to `systems/torgeternity/images/characters/threat-{cosm}`
 
