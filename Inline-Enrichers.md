@@ -18,6 +18,9 @@ The simplest checks involve just specifying the tag of the skill of attribute wh
 
 More complex tests can be created by specifying all the parameters required by the Test function (where the first word in the inline parameters is assigned to `testType`).
 `@Check[interactionAttack|skillName=intimidation|dn=targetIntimidation|unskilledUse=true]`
+
+Note that `unskilledUse=true` can be used to allow a skill check to be performed for a skill which would not normally be allowed when unskilled (e.g. Kinesis).
+
 # @Buff[...]
 A specific set of temporary modifiers can be specified which will applied to the actors as an active effect (with an optional duration):
 
