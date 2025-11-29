@@ -1,21 +1,21 @@
 Welcome to the torgeternity wiki!
 
-[[Scenes]]
+[[Scenes]] - to define cosm zones
 
-[[Drama Cards]]
+[[Drama Cards]] - used in the Combat Tracker
 
-[[Active Effects]]
+[[Active Effects]] - used to implement situation-specific changes to the core algorithms.
 
-[[Inline Enrichers]]
+[[Item Traits]] - allows AEs to be applied more specifically.
 
-[[Item Traits]]
+[[Inline Enrichers]] - to speed up the game by assisting the GM and Players.
 
-[[Using your own Cosms]]
+[[Using your own Cosms]] - customising the game system to your own campaign.
 
 [[SK Data elements after 3.0.4]]
 
 [[Storm Knight Data Elements]]
 
-[[Other tricks you can do]]
+[[Other tricks you can do]] - miscellaneous advise.
 
-[[Helpful Modules]]
+[[Helpful Modules]] - some modules that might improve your gaming experience.
