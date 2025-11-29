@@ -57,7 +57,23 @@ Hooks.on('torgSetupCosms', (config) => {
 })
 ```
 
-A language file: 
+Or extend the existing list of cosms by adding `planetMars`...
+
+```js
+Hooks.on('torgSetupCosms', (config) => {
+  config.axiomByCosm.planetMars = {
+    magic: 9,
+    social: 23,
+    spirit: 10,
+    tech: 23,
+  };
+
+  config.cosmPossyIcons.planetMars      = `modules/my-torg-cosms/images/small_possy_planetMars.png`;
+  config.cosmPossyLargeIcons.planetMars = `modules/my-torg-cosms/images/large_possy_planetMars.png`;
+})
+```
+
+A language file for both cases: 
 ```json
 {
   "torgeternity": {
