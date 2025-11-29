@@ -46,7 +46,7 @@ This inline will apply the indicate `status` to the selected tokens.
 `@Condition[status|overlay]` adds the condition and displays it as an overlay
 `@Condition[status|toggle|overlay]` toggle the on/off state of the condition, and if toggled to the on state then it will be an overlay
 
-Adding `stymied` and `vulnerable` to an actor already with that condition will replace the existing condition with `veryStymied` or `veryVulnerable`.
+Adding `stymied` and `vulnerable` to an actor already with that condition will upgrade the existing condition to `veryStymied` or `veryVulnerable`.
 
 The full list of status effects is given by the `id` field of each entry in `CONFIG.statusEffects`
 # @Damage[...]
