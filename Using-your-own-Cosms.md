@@ -24,8 +24,12 @@ Note that when dragging a Threat actor onto the scene, if the the token image pa
 
 Search for `livingLand` in torgeternity.css, en.json and the *.js files to see what needs customising in your own code.
 
+If you want to simply add more cosms to the existing cosms, then add your new cosm to the variables as another property.
+
+It is recommended to use [camelCase](https://en.wikipedia.org/wiki/Camel_case) as the property name for your new cosm (keeping it to only letters without spaces or other punctuation).
+
 ## Example
-Using the following in your own module (called "my-torg-cosms" in the below code):
+Using the following in your own module (called "my-torg-cosms" in the below code) to replace the default cosms with your own cosms:
 
 ```js
 Hooks.on('torgSetupCosms', (config) => {
