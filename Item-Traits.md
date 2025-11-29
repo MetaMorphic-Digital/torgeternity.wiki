@@ -58,6 +58,7 @@ These traits could be used to identify which of the defense Armor/Defense traits
 
 ### Others
 bulky, reload, blackPowder, shotgun, pistol, carbine
+
 lowestArmor, ignoresArmor
 
 ## Defense traits
