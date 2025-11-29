@@ -12,10 +12,10 @@ Welcome to the torgeternity wiki!
 
 [[Using your own Cosms]] - customising the game system to your own campaign.
 
-[[SK Data elements after 3.0.4]]
-
-[[Storm Knight Data Elements]]
-
 [[Other tricks you can do]] - miscellaneous advise.
 
 [[Helpful Modules]] - some modules that might improve your gaming experience.
+
+[[SK Data elements after 3.0.4]] - post 3.0.4 settings
+
+[[Storm Knight Data Elements]] - pre 3.0.4 settings
