@@ -17,3 +17,5 @@ Welcome to the torgeternity wiki!
 [[Storm Knight Data Elements]]
 
 [[Other tricks you can do]]
+
+[[Helpful Modules]]
