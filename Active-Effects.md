@@ -11,7 +11,7 @@ The following settings will apply when the Item (e.g. weapon or spell) containin
 - `Apply Effect on Attack` - this AE is transferred to the Target on a successful attack.
 - `Apply Effect on Outcome` - this AE will only be considered if the skill check/attack has a particular Outcome (mishap, failure, standard, good, outstanding).
 - `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
-- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits.
+- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. supernaturalEvil).
 
 ## Special Attribute Keys
 
