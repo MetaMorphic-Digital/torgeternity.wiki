@@ -10,6 +10,8 @@ Welcome to the torgeternity wiki!
 
 [[Inline Enrichers]] - to speed up the game by assisting the GM and Players.
 
+[[Effects Panel]] - shows the (temporary) effects affecting the currently selected token.
+
 [[Using your own Cosms]] - customising the game system to your own campaign.
 
 [[Other tricks you can do]] - miscellaneous advise.
