@@ -7,17 +7,6 @@ Starting from 2.9.4 , effects on attributes are taken into account for skills, m
 
 The following stats are modifiable through the Effects tabs for items and actors:
 
-## Skills (modified for computation with modified attributes)
-* system.skills.[yourSkillHere].adds (example **.alteration.**, or **.waterVehicles.**)
- - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
-   - system.skills.(skillname).unskilledUse
-   - Change mode: Override
-   - Effect value: 1
-* system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
-* system.skills.airVehicles.adds
-* system.skills.airVehicles.isFav
-* etc
-
 ## Attributes (before 3.8.0)
 * system.attributes.charisma
 * system.attributes.dexterity
@@ -37,31 +26,54 @@ The following stats are modifiable through the Effects tabs for items and actors
 * (works with each attributes, adding ``IsFav``)
 
 ## Defenses
-* system.dodgeDefenseMod (used because dodge is computed from modified base attribute)
-* system.meleeWeaponsDefenseMod (same reason)
-* system.unarmedCombatDefenseMod 
-* system.intimidationDefenseMod
-* system.maneuverDefenseMod
-* system.tauntDefenseMod
-* system.trickDefenseMod
+* defenses.dodge.mod
+* defenses.meleeWeapons.mod
+* defenses.unarmedCombat.mod
+* defenses.intimidation.mod
+* defenses.maneuver.mod
+* defenses.taunt.mod
+* defenses.trick.mod
+* defenses.toughness.mod
+* defenses.armor.mod
+
+## Move
+* system.other.moveMod
+* system.other.runMod
+
+## Health
+* fatigue
+* system.shock.max
+* system.wounds.max
+
+## Damage
+* unarmed.damageMod (only for the hardcoded unarmed attack)
+* system.unarmedDamageMod 
+* test.damage
+* test.weaponAP
+
+## Skills (modified for computation with modified attributes)
+* system.skills.[yourSkillHere].adds
+* system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
+ - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
+   - system.skills.(skillname).unskilledUse
+   - Change mode: Override
+   - Effect value: 1
+* system.skills.airVehicles.adds
+* system.skills.airVehicles.isFav
+* etc
+
+<details>
+</details>
 
 ## Others
-* system.other.toughness
-* system.other.armor
-* system.other.fatigue (Do you know a click on Fatigue applies it to the character ?)
-* system.shock.max
-* system.shock.value
-* system.wounds.max
-* system.wounds.value
+* system.other.maxDex
+* system.other.minStr
 * system.other.cosm
 * system.axioms.magic
 * system.axioms.social
 * system.axioms.spirit
 * system.axioms.tech
 * system.other.possibilities.possMod
-* system.xp.unspent
-* system.xp.earned
-* system.unarmedDamageMod (used with the base interaction attack beside the 4 others, for others attacks/items based on unarmed skill, fill the sheet values)
 
 ## For vehicle
 * system.passengers
@@ -88,7 +100,3 @@ If damage adjustement is needed (soak, reduce or ignore shock for example) you c
 ### ``Soak damage``
 Makes a Reality skill roll, gives the result of Soaking in ChatNote, then you can right-click the Apply damage and modify the values.
 ***
-## Movement
-Movement and Run can be altered with these 2 Elements:
-* system.other.moveMod
-* system.other.runMod
