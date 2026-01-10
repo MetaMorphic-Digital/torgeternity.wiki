@@ -58,12 +58,9 @@ The following stats are modifiable through the Effects tabs for items and actors
    - system.skills.(skillname).unskilledUse
    - Change mode: Override
    - Effect value: 1
-* system.skills.airVehicles.adds
-* system.skills.airVehicles.isFav
-* etc
 
 <details>
-<summary><h2> Full Skills-List</h2></summary>
+<summary><h2> Full [yourSkillHere]-List</h2></summary>
 <p>airVehicles</p>
 <p>alteration</p>
 <p>apportation</p>
