@@ -6,6 +6,10 @@ Welcome to the torgeternity wiki!
 
 [[Active Effects]] - used to implement situation-specific changes to the core algorithms.
 
+[[Data Elements]] - post 3.0.4 settings
+
+[[Data Elements (Outdated)]] - pre 3.0.4 settings
+
 [[Item Traits]] - allows AEs to be applied more specifically.
 
 [[Inline Enrichers]] - to speed up the game by assisting the GM and Players.
@@ -18,6 +22,3 @@ Welcome to the torgeternity wiki!
 
 [[Helpful Modules]] - some modules that might improve your gaming experience.
 
-[[SK Data elements after 3.0.4]] - post 3.0.4 settings
-
-[[Storm Knight Data Elements]] - pre 3.0.4 settings
