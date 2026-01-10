@@ -7,13 +7,6 @@ Starting from 2.9.4 , effects on attributes are taken into account for skills, m
 
 The following stats are modifiable through the Effects tabs for items and actors:
 
-## Attributes (before 3.8.0)
-* system.attributes.charisma
-* system.attributes.dexterity
-* system.attributes.mind
-* system.attributes.spirit
-* system.attributes.strength
-
 ## Attributes (after 3.8.0)
 * system.attributes.charisma.value
 * system.attributes.dexterity.value
