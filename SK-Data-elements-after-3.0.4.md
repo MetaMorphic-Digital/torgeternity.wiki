@@ -63,7 +63,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * etc
 
 <details>
-<summary><h1> Full Skills-List</h1></summary>
+<summary><h2> Full Skills-List</h2></summary>
 <p>airVehicles</p>
 <p>alteration</p>
 <p>apportation</p>
