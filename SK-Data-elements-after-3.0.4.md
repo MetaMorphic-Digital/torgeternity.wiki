@@ -63,6 +63,47 @@ The following stats are modifiable through the Effects tabs for items and actors
 * etc
 
 <details>
+<summary>## Full Skills-List</summary>
+<p>airVehicles</p>
+<p>alteration</p>
+<p>apportation</p>
+<p>beastRiding</p>
+<p>computers</p>
+<p>conjuration</p>
+<p>divination</p>
+<p>dodge</p>
+<p>energyWeapons</p>
+<p>energyWeapons</p>
+<p>evidenceAnalysis</p>
+<p>faith</p>
+<p>find</p>
+<p>fireCombat</p>
+<p>firstAid</p>
+<p>heavyWeapons</p>
+<p>kinesis</p>
+<p>landVehicles</p>
+<p>language</p>
+<p>lockpicking</p>
+<p>maneuver</p>
+<p>medicine</p>
+<p>meleeWeapons</p>
+<p>missileWeapons</p>
+<p>persuasion</p>
+<p>precognition</p>
+<p>profession</p>
+<p>reality</p>
+<p>scholar</p>
+<p>science</p>
+<p>stealth</p>
+<p>streetwise</p>
+<p>survival</p>
+<p>taunt</p>
+<p>telepathy</p>
+<p>tracking</p>
+<p>trick</p>
+<p>unarmedCombat</p>
+<p>waterVehicles</p>
+<p>willpower</p>
 </details>
 
 ## Others
