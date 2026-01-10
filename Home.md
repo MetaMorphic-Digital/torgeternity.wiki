@@ -4,17 +4,17 @@ Welcome to the torgeternity wiki!
 
 [[Drama Cards]] - used in the Combat Tracker
 
-[[Active Effects]] - used to implement situation-specific changes to the core algorithms.
-
-[[Data Elements]] - post 3.0.4 settings
-
-[[Data Elements (Outdated)]] - pre 3.0.4 settings
-
 [[Item Traits]] - allows AEs to be applied more specifically.
 
 [[Inline Enrichers]] - to speed up the game by assisting the GM and Players.
 
 [[Effects Panel]] - shows the (temporary) effects affecting the currently selected token.
+
+[[Active Effects]] - used to implement situation-specific changes to the core algorithms.
+
+[[Data Elements]] - post 3.0.4 settings
+
+[[Data Elements (Outdated)]] - pre 3.0.4 settings
 
 [[Using your own Cosms]] - customising the game system to your own campaign.
 
