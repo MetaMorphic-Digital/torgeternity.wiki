@@ -61,7 +61,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 
 <details>
 <summary><h2> Full [yourSkillHere]-List</h2></summary>
-airVehicles</br>
+<p>airVehicles</br>
 alteration</br>
 apportation</br>
 beastRiding</br>
@@ -100,7 +100,7 @@ tracking</br>
 trick</br>
 unarmedCombat</br>
 waterVehicles</br>
-willpower</br>
+willpower</p>
 </details>
 
 ## Others
