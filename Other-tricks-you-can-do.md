@@ -23,12 +23,12 @@ From now on, if you click the macro, "Hard (14)" will be automatically assigned.
 
 You have the options of the following DNs (entered as case-sensitive strings):
 
-- 'veryEasy'
-- 'easy'
-- 'standard' (for standard, you don't have to add anything- standard is, well, standard)
-- 'challenging'
-- 'hard'
-- 'veryHard'
-- 'heroic'
-- 'nearImpossible'
+- "veryEasy"
+- "easy"
+- "standard" (for standard, you don't have to add anything- standard is, well, standard)
+- "challenging"
+- "hard"
+- "veryHard"
+- "heroic"
+- "nearImpossible"
 - a specific number (added as the actual number, not a string).
