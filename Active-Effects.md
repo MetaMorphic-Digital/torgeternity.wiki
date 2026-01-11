@@ -21,5 +21,5 @@ The following settings will apply when the Item (e.g. weapon or spell) containin
 ## Examples
 
 `Holy Water Shells` should have an AE with:
-- `test.damage` set to '2'
+- `test.damage` set to `2`
 - `Apply if Defend Trait` set to `Supernatural Evil`
