@@ -50,10 +50,10 @@ The "play card" button is enabled again when the GM presses the **NEW** or **KEE
 
 When each actor of the corresponding faction **ends their turn** they will automatically suffer the amount of shock shown in the **Fatigue** box on their Actor sheet (default 2).
 
-### Setback ✕
+### Setback
 *"Setbacks represent bad luck or wavering morale for the affected side. The Game Master should figure out a likely and unfortunate turn of events. Perhaps reinforcements for the other side show up or an environmental situation causes danger. If the GM doesn’t have something prepared, those who are Setback lose their next turn— they hesitate, are distracted, or are otherwise delayed."*
 
-No automation - the GM will just have to do some work!
+**No automation** - the GM will just have to do some work!
 
 ### Stymied
 *"Everyone on this side becomes Stymied (−2 to all tests) until the end of their next turn."*
