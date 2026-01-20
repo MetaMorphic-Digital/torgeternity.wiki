@@ -15,6 +15,8 @@ The following settings will apply when the Item (e.g. weapon or spell) containin
 
 ## Special Attribute Keys
 
+The following two special attribute keys can be used in conjunction with the Apply If Attack/Defend Trait(s) above:
+
 - `test.damage` (number) will modify the damage inflicted by the Item with this AE.
 - `test.weaponAP` (number) will modify the AP of the Item with this AE.
 
