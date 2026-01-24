@@ -27,7 +27,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * defenses.taunt.mod
 * defenses.trick.mod
 * defenses.toughness
-* defenses.armor.mod
+* defenses.armor
 
 ## Move
 * system.other.moveMod
