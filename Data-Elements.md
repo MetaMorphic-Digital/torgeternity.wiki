@@ -1,10 +1,3 @@
-_(Legacy information)_
-
-(NOTE: currently, you _cannot_ modify effects in an item once it is embedded in an actor. Item modifications must be made before you drag them onto an actor. But you can modify the effect transferred by the item on the character, it won't update the item's effect)<br>
-(One thing important is that when you change a value on a sheet (attribute/adds increase by spending xp for example), **disable** any effects potentially affecting it, or nothing would really change.)
-
-Starting from 2.9.4 , effects on attributes are taken into account for skills, modifying a skill becomes less intuitive **skill.value can no more** be "effected".<br>The best way to do it is modify the **skill.adds**.<br>It affects also defenses, and a new variable must be used.
-
 The following stats are modifiable through the Effects tabs for items and actors:
 
 ## Attributes (after 3.8.0)
@@ -28,6 +21,25 @@ The following stats are modifiable through the Effects tabs for items and actors
 * defenses.trick.mod
 * defenses.toughness
 * defenses.armor
+
+### Armor/Defense against specific types of damage
+
+The following Armor/Defense on the target apply when the Item being used for the attack has the corresponding "X Damage" trait.
+
+**xxxArmor** adds to the Armor rating of the defender
+
+**xxxDefense** adds to the defense of the defender
+
+* defenses.damageTraits.energyArmor
+* defenses.damageTraits.energyDefense
+* defenses.damageTraits.fireArmor
+* defenses.damageTraits.fireDefense
+* defenses.damageTraits.forceArmor
+* defenses.damageTraits.forceDefense
+* defenses.damageTraits.iceArmor
+* defenses.damageTraits.iceDefense
+* defenses.damageTraits.lightningArmor
+* defenses.damageTraits.lightningDefense
 
 ## Move
 * system.other.moveMod
