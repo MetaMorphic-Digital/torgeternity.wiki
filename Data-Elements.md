@@ -116,7 +116,7 @@ willpower<br>
 * system.axioms.social
 * system.axioms.spirit
 * system.axioms.tech
-* system.other.possibilities.possMod
+* system.other.possibilities.perAct
 * targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
 
 ## For vehicle
