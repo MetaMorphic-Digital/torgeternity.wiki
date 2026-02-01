@@ -54,7 +54,7 @@ These could modify the list of available bursts in the Test Check dialog.
 These could modify the list of available blasts in the Test Check dialog.
 
 ### energyDamage, fireDamage, forceDamage, iceDamage, lightningDamage
-These traits could be used to identify which of the defense Armor/Defense traits would apply to the attack.
+These traits could be used to identify which of the `defenses.damageTraits.*` data elements would apply to the attack.
 
 ### Others
 bulky, reload, blackPowder, shotgun, pistol, carbine
@@ -65,12 +65,6 @@ lowestArmor, ignoresArmor
 
 ### fullBody, torso
 These two traits could affect the amount of cover shown in the Test Check dialog.
-
-### energyArmor, fireArmor, forceArmor, iceArmor, lightningArmor
-When attack damage is of the appropriate type then this trait will add to the Armor rating of the defender.
-
-### energyDefense, fireDefense, forceDefense, iceDefense, lightningDefense
-When the attack damage is of the appropriate type then this trait will add to the Defense rating of the defender.
 
 ### supernaturalEvil
 This trait can be be set on Items (e.g. Undead Perk) attached to threats to indicate that they are Supernatural Evil (AEs can then trigger based on this trait being present on the target by setting the AE's `Apply if Defend Trait` field to this trait).
