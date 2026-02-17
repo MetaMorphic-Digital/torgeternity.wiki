@@ -23,11 +23,12 @@ The following two special attribute keys can be used in conjunction with the App
 ## Examples
 
 `Holy Water Shells` should have an AE with:
-- `test.damage` set to `2`
+- `Display as Combat Toggle` ticked (so the ammo can be selected on the main page of the Actor sheet)
 - `Apply Effect on Attack` ticked
 - `Apply if Defend Trait` set to `Supernatural Evil`
+- `test.damage` set to `2`
 
 `Holy Water (Flask)` should have basic flat damage of "0" and have an AE with:
-- `test.damage` set to `12`
 - `Apply Effect on Attack` ticked
 - `Apply if Defend Trait` set to `Supernatural Evil`
+- `test.damage` set to `12`
