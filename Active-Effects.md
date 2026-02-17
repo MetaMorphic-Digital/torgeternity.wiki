@@ -22,7 +22,7 @@ The following two special attribute keys can be used in conjunction with the App
 
 ## Examples
 
-`Holy Water Shells` should have an AE with:
+`Slayer's Gun` could have an AE called "Holy Water Shells" with:
 - `Display as Combat Toggle` ticked (so the ammo can be selected on the main page of the Actor sheet)
 - `Apply Effect on Attack` ticked
 - `Apply if Defend Trait` set to `Supernatural Evil`
