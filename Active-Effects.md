@@ -22,6 +22,6 @@ The following two special attribute keys can be used in conjunction with the App
 
 ## Examples
 
-`Holy Water Shells` should have an AE with:
-- `test.damage` set to `2`
+`Holy Water Shells` should have basic flat damage of "0" and have an AE with:
+- `test.damage` set to `12`
 - `Apply if Defend Trait` set to `Supernatural Evil`
