@@ -8,17 +8,22 @@ Active Effects remain on the Item, so editing the AE from an Actor will actually
 
 The following settings will apply when the Item (e.g. weapon or spell) containing the AE is used in an attack.
 
-- `Apply Effect on Attack` - this AE is transferred to the Target on a successful attack.
+- `Display as Combat Toggle` - this AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
+- `Apply Effect on Attack` - this AE can be transferred to the Target if the check has any level of success.
 - `Apply Effect on Outcome` - this AE will only be considered if the skill check/attack has a particular Outcome (mishap, failure, standard, good, outstanding).
 - `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
 - `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. supernaturalEvil).
 
+The AEs with `Apply Effect on Attack/Outcome` are only actually transferred to the target's via the "Effects" button displayed in the chat card.
+
 ## Special Attribute Keys
 
-The following two special attribute keys can be used in conjunction with the Apply If Attack/Defend Trait(s) above:
+The following special attribute keys can be used in conjunction with the `Apply If Attack/Defend Trait` settings above:
 
 - `test.damage` (number) will modify the damage inflicted by the Item with this AE.
 - `test.weaponAP` (number) will modify the AP of the Item with this AE.
+- `test.shock` (number) will modify the amount of shock inflicted (after the damage has been converted to wounds/shock).
+- `test.wounds` (number) will modify the number of wounds inflicted (after the damage has been converted to wounds/shock).
 
 ## Examples
 
