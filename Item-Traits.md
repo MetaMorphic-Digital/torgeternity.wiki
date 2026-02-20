@@ -6,6 +6,8 @@ The full list of traits can be found in your browser's console, by displaying th
 
 For a specific item type, the list can be found in `CONFIG.torgeternity.specificItemTraits.<itemtype>`
 
+The traits on the attacker/defender can be used to conditionally apply an Active Effect to a skill check.
+
 ## Attacks
 
 Each attack will have a set of **Attack Traits** (from the attacker's weapon/power) and a set of **Defense Traits** (from the defender's equipped armor).
