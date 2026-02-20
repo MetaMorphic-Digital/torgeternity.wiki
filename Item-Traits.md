@@ -38,6 +38,11 @@ Any calculated wounds is ignored (e.g. Taser weapon).
 ### dazing
 If at least one wound is inflicted in an attack, one of the wounds is converted into 3 shock.
 
+### {energy|fire|force|ice|lightning}Damage/Armor/Defense
+When the `{type}Damage` attribute is on an Item used in a test, the defender will be checked for the corresponding `{type}Armor` and `{type}Defense` to modify the results of the test.
+
+The value of Armor/Defense need to be set on the defending Actor by an AE, modifying the property `defenses.damageTraits.{type}Armor` or `defenses.damageTraits.{type}Defense`
+
 # Future Possible Automation
 
 ## Melee traits
@@ -52,9 +57,6 @@ These could modify the list of available bursts in the Test Check dialog.
 
 ### small/medium/large/veryLarge/hugeBlast
 These could modify the list of available blasts in the Test Check dialog.
-
-### energyDamage, fireDamage, forceDamage, iceDamage, lightningDamage
-These traits could be used to identify which of the `defenses.damageTraits.*` data elements would apply to the attack.
 
 ### Others
 bulky, reload, blackPowder, shotgun, pistol, carbine
