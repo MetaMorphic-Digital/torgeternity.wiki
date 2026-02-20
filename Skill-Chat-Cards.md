@@ -4,9 +4,17 @@ The layout of the card is slightly different depending on the state of the `High
 
 <img width="372" height="460" alt="image" src="https://github.com/user-attachments/assets/dd387329-5444-43f3-83df-c061fbbdfdec" /><img width="379" height="493" alt="image" src="https://github.com/user-attachments/assets/7574914d-50e1-44c1-a3e0-f1b6a7031b7c" />
 
+In the following, "attacker" is used to refer to the Actor performing the skill check.
+
 ## Attack Buttons
 
 After the initial dice roll, various options will be made available to modify the die result:
+
+### Draw Destiny
+Displayed when an Approved Action has been performed, to draw a destiny card for the attacker.
+
+### Vulnerable
+For `Unwieldy` weapons which fail to hit, marks the attacker as Vulnerable (or Very Vulnerable if already Vulnerable).
 
 ### Favored
 A favored choice will appear if your roll is favored (skills mainly).
@@ -39,6 +47,9 @@ Indicate that one of the many "+3" cards were played to add 3 to the *skill tota
 
 ## Target Buttons
 
+### Ping
+The Ping button will ping the target on the canvas (modifier keys will perform their normal Foundry function).
+
 ### BD
 Used by the attacker to add one rolled BD to the damage inflicted on the target.
 
@@ -53,3 +64,24 @@ It allows to players to apply damages printed on the card to their own character
 You need to ``target`` your token for that.
 
 Hold the `Shift` key and click on the button to modify the number of wounds and/or soak inflicted by the attack.
+
+### +Effect
+Applies the Active Effects to the target (which were marked as "Transfer on Attack/Outcome").
+
+### Stymied
+Marks the target as Stymied (or Very Stymied if already Stymied). (e.g. Interaction Attack, or weapon with 'stagger' trait)
+
+### Vulnerable
+Marks the target as Vulnerable (or Very Vulnerable if already Vulnerable). (e.g. Interaction Attack)
+
+### Backlash1
+Applies 2 shock to the attacker.
+
+### Backlash2
+Applies 1 shock to the attacker.
+
+### Backlash3
+Applies `stymied` to the attacker.
+
+### Reconnect
+Displayed if an attempt to reconnect was successful. It removes the 'disconnected' state from the attacker.
