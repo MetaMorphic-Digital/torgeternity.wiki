@@ -1,4 +1,4 @@
-The following inline enrichers can be added to Journal Entries or Text macros to provide a button that players can click on in order to perform the action. When displayed in Journals, GMs are given an additional button that allows them to post the test into the chat log so that players have a button to press.
+The following inline enrichers can be added to Journal Entries or Text macros to provide a button that players can click on in order to perform the action. When displayed in Journals, GMs are given an additional button (the speech bubble) that allows them to post the test into the chat log so that players have a button to press.
 
 All enrichers follow the standard Foundry syntax of `@Check[parameters]{optional label}` (the `{label}` is optional, and if omitted the `parameters` will be formatted appropriately by the inline enricher).
 
