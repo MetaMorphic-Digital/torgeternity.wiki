@@ -1,10 +1,10 @@
 The layout of the card is slightly different depending on the state of the `Highest DN` game setting - When OFF, the check result is displayed locally for each target:
 
-<img width="372" height="460" alt="image" src="https://github.com/user-attachments/assets/dd387329-5444-43f3-83df-c061fbbdfdec" />
+<img width="372" height="460" alt="image" src="https://github.com/user-attachments/assets/dd387329-5444-43f3-83df-c061fbbdfdec" /><img width="379" height="493" alt="image" src="https://github.com/user-attachments/assets/7574914d-50e1-44c1-a3e0-f1b6a7031b7c" />
 
 When `Highest DN` game setting is ON the results are displayed more prominently near the top of the chat card.
 
-<img width="379" height="493" alt="image" src="https://github.com/user-attachments/assets/7574914d-50e1-44c1-a3e0-f1b6a7031b7c" />
+
 
 ## Attack Buttons
 
