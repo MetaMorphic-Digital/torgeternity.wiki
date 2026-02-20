@@ -8,7 +8,7 @@ The following stats are modifiable through the Effects tabs for items and actors
 * system.attributes.strength.value
 
 ### For all attributes you can set Favored (example)
-* system.attributes.mindIsFav (Override to 1 for favored)
+* system.attributes.mindIsFav (Override to `true` for favored)
 * (works with each attributes, adding ``IsFav``)
 
 ## Defenses
@@ -26,9 +26,9 @@ The following stats are modifiable through the Effects tabs for items and actors
 
 The following Armor/Defense on the target apply when the Item being used for the attack has the corresponding "X Damage" trait.
 
-**xxxArmor** adds to the Armor rating of the defender (when the attack has the corresponding `xxxDamage` trait).
+**xxxArmor** adds to the Armor rating of the defender.
 
-**xxxDefense** adds to the defense of the defender (when the attack has the corresponding `xxxDamage` trait).
+**xxxDefense** adds to the defense of the defender.
 
 * defenses.damageTraits.energyArmor
 * defenses.damageTraits.energyDefense
