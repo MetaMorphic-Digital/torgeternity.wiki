@@ -62,7 +62,7 @@ The following Armor/Defense on the target apply when the Item being used for the
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
    - system.skills.(skillname).unskilledUse
    - Change mode: Override
-   - Effect value: 1
+   - Effect value: true
 
 <details>
 <summary><h2> Full [yourSkillHere]-List</h2></summary>
@@ -116,7 +116,7 @@ willpower<br>
 * system.axioms.social
 * system.axioms.spirit
 * system.axioms.tech
-* system.other.possibilities.perAct
+* system.other.possibilities.perAct  (the number of possibilities received at the start of each act)
 * targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
 
 ## For vehicle
