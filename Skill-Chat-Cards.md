@@ -12,43 +12,46 @@ After the initial dice roll, various options will be made available to modify th
 
 ### Favored
 A favored choice will appear if your roll is favored (skills mainly).
-As soon as you modify the roll (possibility/+3 card etc...) the option disappears.
-Second roll is kept.
+
+As soon as you modify the roll through one of the other buttons, this option disappears.
+
+The Second roll is kept.
 
 ### Disfavored
 Beware, the disfavored behaviour is live, first reroll will be cancelled.
 
 ### Possibility
-
 Spend a possibility to modify the roll.
 
-### UP
+Hold `Shift` to roll the possibility WITHOUT applying a minimum of 10 to the roll.
 
-Take advantage of UP available from the active Drama Card (or elsewhere).
+Hold `Ctrl` to choose to spend a COSM-specific Possibility instead of one of the base pool (the ensuing dialog will allow you to also NOT apply the minimum of 10, if required).
+
+### UP
+Take advantage of UP available from the active Drama Card (or elsewhere), by adding an additional (exploding) dice roll to the *dice total*.
 
 ### Hero
-
-Indicate that a "Hero" card was played to modify the result.
+Indicate that a "Hero" card was played to modify the result (by making another possibility addition).
 
 ### Drama
-
-Indicate that a "Drama" card was played to modify the result.
+Indicate that a "Drama" card was played to modify the result (by making another possibility addition).
 
 ### +3 Card
-
-Indicate that one of the many "+3" cards were played to modify the result.
+Indicate that one of the many "+3" cards were played to add 3 to the *skill total* (after the Torg Bonus has been determined).
 
 ## Target Buttons
 
 ### BD
+Used by the attacker to add one rolled BD to the damage inflicted on the target.
 
-Used by the attacker to increase the damage inflicted on the target.
+Holding the `Shift` key to roll two BD and take the higher result.
 
 ### Soak
-Makes a Reality skill roll, gives the result of Soaking in ChatNote, then you can right-click the Apply damage and modify the values.
+Makes a Reality skill roll, gives the result of Soaking in a new chat message. Pressing the "Apply Soak" button in the soak result will update the original skill check chat message.
 
 ### +Damage
-It allows to players to apply damages printed on the card to their own character. (or any if done by GM)<br>
-You need to ``target`` your token for that.<br>
-If damage adjustement is needed (soak, reduce or ignore shock for example) you can right-click the shortcut.
+It allows to players to apply damages printed on the card to their own character. (or any if done by GM).
 
+You need to ``target`` your token for that.
+
+Hold the `Shift` key and click on the button to modify the number of wounds and/or soak inflicted by the attack.
