@@ -2,6 +2,8 @@ Welcome to the torgeternity wiki!
 
 [[Scenes]] - to define cosm zones
 
+[[Skill Chat Cards]] - the appearance of a skill check in the chat log.
+
 [[Drama Cards]] - used in the Combat Tracker
 
 [[Item Traits]] - allows AEs to be applied more specifically.
