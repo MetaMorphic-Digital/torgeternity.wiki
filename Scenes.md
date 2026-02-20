@@ -10,6 +10,6 @@ Unless the zone is Pure, a second cosm can be defined for the zone.
 
 The configured cosms are used to determine which table tents are available from the scene navigation panel.
 
-The configured cosms define the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card, as well as defining which equipment/abilities can be used while the Actor is disconnected. (In a **Mixed** zone, the axioms are the higher from either zone.)
+The configured cosms define the axioms which will be checked when checking for disconnection triggered by a **Surge** drama card, as well as defining which equipment/abilities can be used while the Actor is disconnected. (In a **Mixed** zone, the axioms are the higher from either zone.) The contradiction case (1 or 4) is displayed as a superscript on Item names on the Actor sheet.
 
 The configured cosms also determine whether a second Possibility can be spent on a skill check, such as allowed by the **Law of Action** in the Nile Empire.  (these can be configured by changing `CONFIG.torgeternity.actionLawCosms`)
