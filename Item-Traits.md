@@ -12,8 +12,6 @@ Each attack will have a set of **Attack Traits** (from the attacker's weapon/pow
 
 *In the future, the attack and defense traits might be shown in the test's resulting chat card*
 
-# Automated Traits
-
 ### fragile
 When an attack roll is a natural 1, an additional reminder message is added to the chat card.
 
@@ -38,32 +36,35 @@ Any calculated wounds is ignored (e.g. Taser weapon).
 ### dazing
 If at least one wound is inflicted in an attack, one of the wounds is converted into 3 shock.
 
-### {energy|fire|force|ice|lightning}Damage/Armor/Defense
-When the `{type}Damage` attribute is on an Item used in a test, the defender will be checked for the corresponding `{type}Armor` and `{type}Defense` to modify the results of the test.
+### {energy|fire|force|ice|lightning}Damage
+Indicates that all the damage inflicted by this item is of the specified type (for use with `{type}Defense` and `{type}Armor` defensive traits).
 
-The value of Armor/Defense need to be set on the defending Actor by an AE, modifying the property `defenses.damageTraits.{type}Armor` or `defenses.damageTraits.{type}Defense`
-
-# Future Possible Automation
+### lowestArmor, ignoresArmor _(no automation)_
 
 ## Melee traits
 
-### Other traits
+### Other traits _(no automation)_
 nonLethal, small, quick, wounding, thrown, twoHanded
 
 ## Ranged Weapon traits
 
-### short/long/heavyBurst
-These could modify the list of available bursts in the Test Check dialog.
-
 ### small/medium/large/veryLarge/hugeBlast
-These could modify the list of available blasts in the Test Check dialog.
+When an attack is made with a `Blast` trait, the number of targets is set to 1 regardless of how many tokens are actually targeted.
 
-### Others
+_(In the future, these could modify the list of available bursts in the Test Check dialog.)_
+
+### short/long/heavyBurst _(no automation)_
+In the future, these could modify the list of available bursts in the Test Check dialog.
+
+### Others _(no automation)_
 bulky, reload, blackPowder, shotgun, pistol, carbine
 
-lowestArmor, ignoresArmor
-
 ## Defense traits
+
+### {energy|fire|force|ice|lightning}Armor/Defense
+When the `{type}Damage` attribute is on an Item used in a test, the defender will be checked for the corresponding `{type}Armor` and `{type}Defense` to modify the results of the test.
+
+The value of Armor/Defense need to be set on the defending Actor by an AE, modifying the property `defenses.damageTraits.{type}Armor` or `defenses.damageTraits.{type}Defense`
 
 ### fullBody, torso
 These two traits could affect the amount of cover shown in the Test Check dialog.
