@@ -6,7 +6,7 @@ The full list of traits can be found in your browser's console, by displaying th
 
 For a specific item type, the list can be found in `CONFIG.torgeternity.specificItemTraits.<itemtype>`
 
-The traits on the attacker/defender can be used to conditionally apply an [Active Effect](https://github.com/MetaMorphic-Digital/torgeternity/wiki/Active-Effects) to a skill check.
+The traits on the attacker/defender can be used to conditionally apply [[Active Effects]] to a skill check.
 
 ## Attacks
 
