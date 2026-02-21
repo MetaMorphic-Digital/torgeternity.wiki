@@ -17,11 +17,9 @@ Displayed when an Approved Action has been performed, to draw a destiny card for
 For `Unwieldy` weapons which fail to hit, marks the attacker as Vulnerable (or Very Vulnerable if already Vulnerable).
 
 ### Favored
-A favored choice will appear if your roll is favored (skills mainly).
+A favored button will appear if your roll is favored (skills mainly). The Second roll is kept.
 
 As soon as you modify the roll through one of the other buttons, this option disappears.
-
-The Second roll is kept.
 
 ### Disfavored
 Beware, the disfavored behaviour is live, first reroll will be cancelled.
