@@ -10,7 +10,7 @@ The following settings will apply when the Item (e.g. weapon or spell) containin
 
 - `Display as Combat Toggle` - this AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
 - `Apply Effect on Attack` - on a successful check, this AE is transferred to the target using the `+Effect` button.
-- `Apply Effect on Outcome` - when the check has this particular outcome(mishap, failure, standard, good, outstanding), this AE is transferred to the target using the `+Effect` button.
+- `Apply Effect on Outcome` - when the check has a particular outcome (mishap, failure, standard, good, outstanding), this AE is transferred to the target using the `+Effect` button.
 - `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
 - `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`).
 
