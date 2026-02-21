@@ -1,8 +1,8 @@
-Torg Eternity uses Foundry's [Active Effects](https://foundryvtt.com/article/active-effects/) system to modify an Actor based on the owned Items.
-
-_Despite other wiki pages, it IS possible to edit active effects on embedded Items on an Actor. Updates to the AE will apply immediately._
+Torg Eternity uses Foundry's [Active Effects](https://foundryvtt.com/article/active-effects/) system to modify an Actor based on the owned Items. Active Effects can also be added directly to Actors.
 
 Active Effects (AE) remain on the Item, so editing the AE from an Actor will actually be editing the AE on the Item owned by the Actor. (The list of AEs on the actor will specify from which Item it comes.)
+
+The list of effects on an Actor identifies the source of the AE (either showing the name of the Item, or "none").
 
 ## Torg Specific Settings
 
