@@ -33,6 +33,8 @@ Hold `Shift` to roll the possibility WITHOUT applying a minimum of 10 to the rol
 
 Hold `Ctrl` to choose to spend a COSM-specific Possibility instead of one of the base pool (the ensuing dialog will allow you to also NOT apply the minimum of 10, if required).
 
+When in the *Nile Empire* the Possibility button will remain to allow for the Law of Action to be applied. Pressing the Possibility button a second time will roll Possibility again, and apply only the higher of the two possibility totals to the *die total*. (The Law of Action applies to any cosm listed in `CONFIG.torgeternity.actionLawCosms`.)
+
 ### UP
 Take advantage of UP available from the active Drama Card (or elsewhere), by adding an additional (exploding) dice roll to the *dice total*.
 
