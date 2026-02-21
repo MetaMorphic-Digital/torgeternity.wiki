@@ -9,10 +9,10 @@ Active Effects remain on the Item, so editing the AE from an Actor will actually
 The following settings will apply when the Item (e.g. weapon or spell) containing the AE is used in an attack.
 
 - `Display as Combat Toggle` - this AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
-- `Apply Effect on Attack` - this AE can be transferred to the Target if the check has any level of success.
-- `Apply Effect on Outcome` - this AE will only be considered if the skill check/attack has a particular Outcome (mishap, failure, standard, good, outstanding).
+- `Apply Effect on Attack` - on a successful check, this AE is transferred to the target using the `+Effect` button.
+- `Apply Effect on Outcome` - when the check has this particular outcome(mishap, failure, standard, good, outstanding), this AE is transferred to the target using the `+Effect` button.
 - `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
-- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. supernaturalEvil).
+- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`).
 
 The AEs with `Apply Effect on Attack/Outcome` are only actually transferred to the target's via the "Effects" button displayed in the chat card.
 
