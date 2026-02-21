@@ -123,7 +123,7 @@ willpower<br>
 
 ## For vehicle
 * system.passengers
-* system.topSpedd.kph
+* system.topSpeed.kph
 * system.maneuver
 * system.toughness (on or after 3.7.0, it's system.other.toughness)
 * system.armor
