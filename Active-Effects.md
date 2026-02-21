@@ -29,11 +29,9 @@ The following special attribute keys can be used in conjunction with the `Apply 
 
 `Slayer's Gun` could have an AE called "Holy Water Shells" with:
 - `Display as Combat Toggle` ticked (so the ammo can be selected on the main page of the Actor sheet)
-- `Apply Effect on Attack` ticked
 - `Apply if Defend Trait` set to `Supernatural Evil`
 - `test.damage` set to `2`
 
 `Holy Water (Flask)` should have basic flat damage of "0" and have an AE with:
-- `Apply Effect on Attack` ticked
 - `Apply if Defend Trait` set to `Supernatural Evil`
 - `test.damage` set to `12`
