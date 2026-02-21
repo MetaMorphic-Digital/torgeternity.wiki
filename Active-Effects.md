@@ -6,7 +6,7 @@ The list of effects on an Actor identifies the source of the AE (either showing 
 
 ## Torg Specific Settings
 
-The following settings will apply when the Item (e.g. weapon or spell) containing the AE is used in an attack.
+The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
 
 - `Display as Combat Toggle` - this AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
 - `Apply Effect on Attack` - on a successful check, this AE is transferred to the target using the `+Effect` button.
