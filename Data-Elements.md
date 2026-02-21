@@ -1,4 +1,4 @@
-The following stats are modifiable through the Effects tabs for items and actors:
+The following stats are modifiable through the [[Active Effects]] tabs for items and actors:
 
 ## Attributes (after 3.8.0)
 * system.attributes.charisma.value
@@ -55,6 +55,8 @@ The following Armor/Defense on the target apply when the Item being used for the
 * system.unarmedDamageMod 
 * test.damage
 * test.weaponAP
+* test.wounds
+* test.shock
 
 ## Skills (modified for computation with modified attributes)
 * system.skills.[yourSkillHere].adds
