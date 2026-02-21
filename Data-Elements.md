@@ -127,22 +127,3 @@ willpower<br>
 * system.maneuver
 * system.toughness (on or after 3.7.0, it's system.other.toughness)
 * system.armor
-
-# New chat cards
-
-## Favored
-A favored choice will appear if your roll is favored (skills mainly).
-As soon as you modify the roll (possibility/+3 card etc...) the option disappears.
-Second roll is kept.
-
-## Disfavored
-Beware, the disfavored behaviour is live, first reroll will be cancelled.
-
-## Damages
-### ``Apply damage``
-It allows to players to apply damages printed on the card to their own character. (or any if done by GM)<br>
-You need to ``target`` your token for that.<br>
-If damage adjustement is needed (soak, reduce or ignore shock for example) you can right-click the shortcut.
-### ``Soak damage``
-Makes a Reality skill roll, gives the result of Soaking in ChatNote, then you can right-click the Apply damage and modify the values.
-***
