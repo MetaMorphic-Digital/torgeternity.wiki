@@ -7,20 +7,22 @@ Recovers up to 5 shock, and removes K.O.
 
 _This works without requiring any chat card_
 
+_A future update might only remove K.O. if the Actor has current shock is the same as maximum shock (in case K.O. was inflicted by some other effect._
+
 ### +3
-The same as pressing the button in the chat card.
+The same as pressing the button in the chat card. _(Adds 3 to the Action Total)_
 
 ### +3 for Dexterity/Strength
-Only automated if the system detects use of a Dexterity or Strength skill.
+Only automated if the system detects use of a Dexterity or Strength skill. _(Adds 3 to the Action Total)_
 
 ### +3 for Charisma/Mind/Spirit
-Only automated if the system detects use of a Dexterity or Strength skill.
+Only automated if the system detects use of a Dexterity or Strength skill. _(Adds 3 to the Action Total)_
 
 ### Hero
-The same as pressing the button in the chat card.
+The same as pressing the button in the chat card. _(Rolls a possibility die)_
 
 ### Drama
-The same as pressing the button in the chat card.
+The same as pressing the button in the chat card. _(Rolls a possibility die)_
 
 ### +1 BD
 If only one target is in the chat card, then the same as pressing the button in the chat card.
