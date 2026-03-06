@@ -41,4 +41,4 @@ _This might change in the future to roll an extra BD for each target in a multi-
 It needs to pass that request to the active GM to make the change.
 
 ### +3 to another (Supporter)
-It needs to prompt user as to which Actor to help, then pass that request to the active GM to change.
+It needs to prompt user as to which Actor to help and then pass that request to the active GM to change.
