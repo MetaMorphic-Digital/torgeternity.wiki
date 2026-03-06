@@ -1,8 +1,12 @@
 _(System Version 13.26.x onwards)_
 
-Some automation has been added to update the chat card for the test being modified. The automation is set via the "Special Action" field in the Card Config dialog.
+Some automation has been added to update the chat card as soon as the card is played from a hand. The automation for each card is set via the "Special Action" field in the Card Config dialog.
+
+The automation can be skipped by holding the SHIFT key while clicking on the "Play Card" button.
 
 In most cases, it looks for the most recent chat card for a Test by the Actor playing the card.
+
+If no valid chat card is found, or the automation cannot be performed, then the card is still played (and will require manual operation by the player and GM).
 
 ### Second Wind
 Recovers up to 5 shock, and removes K.O.
