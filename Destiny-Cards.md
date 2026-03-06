@@ -15,13 +15,13 @@ _This works without requiring any chat card_
 
 _A future update might only remove K.O. if the Actor has current shock is the same as maximum shock (in case K.O. was inflicted by some other effect._
 
-### +3
+### +3 _(e.g. Action)_
 The same as pressing the button in the chat card. _(Adds 3 to the Action Total)_
 
-### +3 for Dexterity/Strength
+### +3 for Dexterity/Strength _(e.g. Adrenaline)_
 Only automated if the system detects use of a Dexterity or Strength skill. _(Adds 3 to the Action Total)_
 
-### +3 for Charisma/Mind/Spirit
+### +3 for Charisma/Mind/Spirit _(e.g. Willpower)_
 Only automated if the system detects use of a Dexterity or Strength skill. _(Adds 3 to the Action Total)_
 
 ### Hero
@@ -30,7 +30,7 @@ The same as pressing the button in the chat card. _(Rolls a possibility die)_
 ### Drama
 The same as pressing the button in the chat card. _(Rolls a possibility die)_
 
-### +1 BD
+### +1 BD _(e.g Coup de Grace)_
 If only one target is in the chat card, then the same as pressing the button in the chat card.
 
 _This might change in the future to roll an extra BD for each target in a multi-target test_
@@ -40,5 +40,5 @@ _This might change in the future to roll an extra BD for each target in a multi-
 ### Seize Initiative
 It needs to pass that request to the active GM to make the change.
 
-### +3 to another (Supporter)
+### +3 to another _(e.g. Supporter)_
 It needs to prompt user as to which Actor to help and then pass that request to the active GM to change.
