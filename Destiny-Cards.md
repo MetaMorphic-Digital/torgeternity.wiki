@@ -1,3 +1,5 @@
+_(System Version 13.26.x onwards)_
+
 Some automation has been added to update the chat card for the test being modified. The automation is set via the "Special Action" field in the Card Config dialog.
 
 In most cases, it looks for the most recent chat card for a Test by the Actor playing the card.
