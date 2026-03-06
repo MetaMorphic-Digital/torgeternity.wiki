@@ -6,6 +6,8 @@ Welcome to the torgeternity wiki!
 
 [[Drama Cards]] - used in the Combat Tracker
 
+[[Destiny Cards]] - automation for some Destiny cards.
+
 [[Item Traits]] - allows AEs to be applied more specifically.
 
 [[Inline Enrichers]] - to speed up the game by assisting the GM and Players.
