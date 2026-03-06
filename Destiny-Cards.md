@@ -13,7 +13,7 @@ Recovers up to 5 shock, and removes K.O.
 
 _This works without requiring any chat card_
 
-_A future update might only remove K.O. if the Actor has current shock is the same as maximum shock (in case K.O. was inflicted by some other effect._
+_A future update might only remove K.O. if the Actor has current shock is the same as maximum shock (in case K.O. was inflicted by some other effect.)_
 
 ### +3 _(e.g. Action)_
 The same as pressing the button in the chat card. _(Adds 3 to the Action Total)_
