@@ -18,10 +18,10 @@ On a successful test, this AE can be transferred to the target using the `+Effec
 When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success), this AE can be transferred to the target using the `+Effect` button.
 
 ### Apply If Attack Trait
-This AE will only be applied if the attacking token has one of these traits. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+This AE will only be applied if the Item being used for the attack has one of these traits, or the ammo if a weapon with ammo is being used for the test. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
 
 ### Apply if Defend Trait
-This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`).  (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`) on a perk, special ability, or rollable special ability (see `CONFIG.torgeternity.defenseTraits` for the full list of traits which are considered to be defense traits).  (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
 
 ### +Transfer button
 In a test result involving an Item with an AE that has one of the two Transfer options set, then the AEs are only actually transferred to the target's via the "Effects" button displayed in the chat card.
