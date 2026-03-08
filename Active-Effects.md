@@ -8,13 +8,23 @@ The list of effects on an Actor identifies the source of the AE (either showing 
 
 The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
 
-- `Display as Combat Toggle` - this AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
-- `Apply Effect on Attack` - on a successful check, this AE is transferred to the target using the `+Effect` button.
-- `Apply Effect on Outcome` - when the check has a particular outcome (mishap, failure, standard, good, outstanding), this AE is transferred to the target using the `+Effect` button.
-- `Apply If Attack Trait` - this AE will only be applied if the attacking token has one of these traits.
-- `Apply if Defend Trait` - this AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`).
+### Display as Combat Toggle
+This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
 
-The AEs with `Apply Effect on Attack/Outcome` are only actually transferred to the target's via the "Effects" button displayed in the chat card.
+### Transfer on Success
+On a successful test, this AE can be transferred to the target using the `+Effect` button. (Do NOT set this if you are setting "Transfer on Outcome" on this AE.
+
+### Transfer on Outcome
+When the test has a particular outcome (mishap, failure, standard, good, outstanding), this AE can be transferred to the target using the `+Effect` button.
+
+### Apply If Attack Trait
+This AE will only be applied if the attacking token has one of these traits. (If the AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+
+### Apply if Defend Trait
+This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`).  (If the AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+
+### +Transfer button
+In a test result involving an Item with an AE that has one of the two Transfer options set, then the AEs are only actually transferred to the target's via the "Effects" button displayed in the chat card.
 
 ## Special Attribute Keys
 
