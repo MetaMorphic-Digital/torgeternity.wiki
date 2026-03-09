@@ -31,7 +31,7 @@ This AE will be applied to a test being made by ANOTHER actor which is targeting
 ## Chat Card
 
 ### +Transfer button
-In a test result involving an Item with an AE that has "Transfer on Outcome" set, one or more "+Effects" buttons will appear in the test result chat card to allow the owning player to transfer the effects onto their Actor. The transferred AE will have the "Transfer on Outcome" field cleared, and the rest of the Torg-specific settings will then apply to the AE doing its work.
+In a test result involving an Item with an AE that has "Transfer on Outcome" set, one or more "+Effects" buttons will appear in the test result chat card to allow the owning of the affected Actors to transfer the effects onto their Actor. The transferred AE will have the "Transfer on Outcome" field cleared, and the rest of the Torg-specific settings will then apply to the AE doing its work.
 
 ## Special Attribute Keys
 
@@ -54,8 +54,8 @@ The following special attribute keys can be used to affect any attack test (and 
 - `test.damage` set to `12`
 
 `Ward Enemy` spell effects:
-- `Transfer on Outcome` set to `Standard Success`
+- `Transfer on Outcome` set to `Standard Success` (or Good or Outstanding, depending on the changes)
 - `Transfer To` set to `Target`
 - `Defend Against Trait` set to `Supernatural Evil`
-- The Changes tab should list the 7 defensive traits with change mode Add and Value 1.
+- The Changes tab should list the 7 defensive traits with change mode `Add` and Value `1`.
 - _See the spell on the Renegade Priest archetype shipped with the game system._
