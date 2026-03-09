@@ -31,7 +31,7 @@ This AE will be applied to a test being made by ANOTHER actor which is targeting
 ## Chat Card
 
 ### +Transfer button
-In a test result involving an Item with an AE that has one of the two Transfer options set, then the AEs are only actually transferred to the target's via the "Effects" button displayed in the chat card.
+In a test result involving an Item with an AE that has "Transfer on Outcome" set, one or more "+Effects" buttons will appear in the test result chat card to allow the owning player to transfer the effects onto their Actor. The transferred AE will have the "Transfer on Outcome" field cleared, and the rest of the Torg-specific settings will then apply to the AE doing its work.
 
 ## Special Attribute Keys
 
