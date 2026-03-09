@@ -9,22 +9,21 @@ The list of effects on an Actor identifies the source of the AE (either showing 
 The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
 
 ### Display as Combat Toggle
-This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off.
-
-### Transfer on Success (Only prior to 13.27.0)
-On a successful test, this AE can be transferred to the target using the `+Effect` button. (Do NOT set this if you are setting "Transfer on Outcome" on this AE.
+This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off. (e.g. Double Tap)
 
 ### Transfer on Outcome
-When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure), this AE can be transferred to the target using the `+Effect` button - the AE will then be active directly on the target Actor.
+When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure) a "+Effect" button will appear in the chat card. Pressing the "+Effect" button will transfer this AE to the actor specified by the "Transfer To" field (usually "Target").
+
+This effect will NOT affect the original Actor in any way - it will only perform its work after it has been transferred.
 
 ### Transfer To
 By default this will be "Target", but it can be set to "Actor" to enable the effects to be set on the Actor initiating the test.
 
 ### Apply If Attack Trait
-This AE will only be applied if the Item being used for the attack has one of these traits, or the ammo if a weapon with ammo is being used for the test. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+This AE will only be applied if the Item (or Ammo) being used for the attack has one of these traits. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
 
 ### Apply if Defend Trait
-This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`) on equipped armour, a perk, special ability, or rollable special ability (see `CONFIG.torgeternity.defenseTraits` for the full list of traits which are considered to be defense traits).  (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`) on equipped armour, a perk, special ability, or rollable special ability (see `CONFIG.torgeternity.defenseTraits` for the full list of traits which are considered to be defense traits).
 
 ### Defend Against Trait
 This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor, if the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work.)
