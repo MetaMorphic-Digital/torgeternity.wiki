@@ -7,20 +7,20 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.attributes.spirit.value
 * system.attributes.strength.value
 
-### For all attributes you can set Favored (example)
-* system.attributes.mindIsFav (Override to `true` for favored)
-* (works with each attributes, adding ``IsFav``)
+### For all attributes you can set Favored to 'true' (example)
+* system.attributes.mind.isFav
+* (works with each attributes, adding `.isFav`)
 
 ## Defenses
-* defenses.dodge.mod
-* defenses.meleeWeapons.mod
-* defenses.unarmedCombat.mod
-* defenses.intimidation.mod
-* defenses.maneuver.mod
-* defenses.taunt.mod
-* defenses.trick.mod
-* defenses.toughness
-* defenses.armor
+* system.defenses.dodge.mod
+* system.defenses.meleeWeapons.mod
+* system.defenses.unarmedCombat.mod
+* system.defenses.intimidation.mod
+* system.defenses.maneuver.mod
+* system.defenses.taunt.mod
+* system.defenses.trick.mod
+* system.defenses.toughness
+* system.defenses.armor
 
 ### Armor/Defense against specific types of damage
 
@@ -30,29 +30,28 @@ The following Armor/Defense on the target apply when the Item being used for the
 
 **xxxDefense** adds to the defense of the defender.
 
-* defenses.damageTraits.energyArmor
-* defenses.damageTraits.energyDefense
-* defenses.damageTraits.fireArmor
-* defenses.damageTraits.fireDefense
-* defenses.damageTraits.forceArmor
-* defenses.damageTraits.forceDefense
-* defenses.damageTraits.iceArmor
-* defenses.damageTraits.iceDefense
-* defenses.damageTraits.lightningArmor
-* defenses.damageTraits.lightningDefense
+* system.defenses.damageTraits.energyArmor
+* system.defenses.damageTraits.energyDefense
+* system.defenses.damageTraits.fireArmor
+* system.defenses.damageTraits.fireDefense
+* system.defenses.damageTraits.forceArmor
+* system.defenses.damageTraits.forceDefense
+* system.defenses.damageTraits.iceArmor
+* system.defenses.damageTraits.iceDefense
+* system.defenses.damageTraits.lightningArmor
+* system.defenses.damageTraits.lightningDefense
 
 ## Move
 * system.other.moveMod
 * system.other.runMod
 
 ## Health
-* fatigue
+* system.fatigue
 * system.shock.max
 * system.wounds.max
 
 ## Damage
-* unarmed.damageMod (only for the hardcoded unarmed attack)
-* system.unarmedDamageMod 
+* system.unarmed.damageMod (only for the hardcoded unarmed attack)
 * test.damage
 * test.weaponAP
 * test.wounds
@@ -119,7 +118,7 @@ willpower<br>
 * system.axioms.spirit
 * system.axioms.tech
 * system.other.possibilities.perAct  (the number of possibilities received at the start of each act)
-* targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
+* system.targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
 
 ## For vehicle
 * system.passengers
