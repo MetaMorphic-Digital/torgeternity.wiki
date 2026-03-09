@@ -28,6 +28,8 @@ This AE will only be applied if the target has one of these defence traits (e.g.
 ### Defend Against Trait
 This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor, only if the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work, see below.)
 
+## Chat Card
+
 ### +Transfer button
 In a test result involving an Item with an AE that has one of the two Transfer options set, then the AEs are only actually transferred to the target's via the "Effects" button displayed in the chat card.
 
