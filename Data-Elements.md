@@ -41,6 +41,8 @@ The following Armor/Defense on the target apply when the Item being used for the
 * system.defenses.damageTraits.lightningArmor
 * system.defenses.damageTraits.lightningDefense
 
+_(These are actually redundant now, since their behavior can be replicated by setting the "Defend Against Trait" field of an Active Effect to the corresponding damage trait.)
+
 ## Move
 * system.other.moveMod
 * system.other.runMod
