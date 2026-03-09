@@ -15,13 +15,19 @@ This AE is displayed on the first tab of the Actor sheet to make it easy to togg
 On a successful test, this AE can be transferred to the target using the `+Effect` button. (Do NOT set this if you are setting "Transfer on Outcome" on this AE.
 
 ### Transfer on Outcome
-When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success), this AE can be transferred to the target using the `+Effect` button.
+When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure), this AE can be transferred to the target using the `+Effect` button - the AE will then be active directly on the target Actor.
+
+### Transfer To
+By default this will be "Target", but it can be set to "Actor" to enable the effects to be set on the Actor initiating the test.
 
 ### Apply If Attack Trait
 This AE will only be applied if the Item being used for the attack has one of these traits, or the ammo if a weapon with ammo is being used for the test. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
 
 ### Apply if Defend Trait
 This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`) on equipped armour, a perk, special ability, or rollable special ability (see `CONFIG.torgeternity.defenseTraits` for the full list of traits which are considered to be defense traits).  (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
+
+### Defend Against Trait
+This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor, if the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work.)
 
 ### +Transfer button
 In a test result involving an Item with an AE that has one of the two Transfer options set, then the AEs are only actually transferred to the target's via the "Effects" button displayed in the chat card.
@@ -45,3 +51,10 @@ The following special attribute keys can be used to affect any attack test (and 
 `Holy Water (Flask)` should have basic flat damage of "0" and have an AE with:
 - `Apply if Defend Trait` set to `Supernatural Evil`
 - `test.damage` set to `12`
+
+`Ward Enemy` spell effects:
+- `Transfer on Outcome` set to `Standard Success`
+- `Transfer To` set to `Target`
+- `Defend Against Trait` set to `Supernatural Evil`
+- The Changes tab should list the 7 defensive traits with change mode Add and Value 1.
+- _See the spell on the Renegade Priest archetype shipped with the game system._
