@@ -63,6 +63,7 @@ _(These are actually redundant now, since their behavior can be replicated by se
 
 <details>
 <summary><h2> Full `yourSkillHere` List</h2></summary>
+<div style="column-count:3">
 airVehicles<br>
 alteration<br>
 apportation<br>
@@ -103,6 +104,7 @@ trick<br>
 unarmedCombat<br>
 waterVehicles<br>
 willpower<br>
+</div>
 </details>
 
 ## Damage
