@@ -8,8 +8,8 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.attributes.strength.value
 
 ### Other fields on attributes and skills
-* system.attributes.`attribute`.damageMod
-* system.attributes.`attribute`.isFav
+* system.attributes.`attributeName`.damageMod
+* system.attributes.`attributeName`.isFav
 
 ## Defenses
 * system.defenses.dodge.mod
@@ -63,7 +63,6 @@ _(These are actually redundant now, since their behavior can be replicated by se
 
 <details>
 <summary><h2> Full `yourSkillHere` List</h2></summary>
-<div style="column-count: 3">
 airVehicles<br>
 alteration<br>
 apportation<br>
@@ -104,7 +103,6 @@ trick<br>
 unarmedCombat<br>
 waterVehicles<br>
 willpower
-</div>
 </details>
 
 ## Damage
@@ -114,7 +112,7 @@ When an Item (weapon/power) is used for an attack, the following four attribute 
 * test.wounds
 * test.shock
 
-`.damageMod` can be applied to any attribute or skill to add an additional amount of damage when a particular attribute or skill is used in a damaging attack (either weapon or power). If both a skill and its attribute have a damageMod then both damageMods will be added to the inflicted damage.
+`damageMod` can be applied to any attribute or skill to add an additional amount of damage when a particular attribute or skill is used in a damaging attack (either weapon or power). If both a skill and its attribute have a damageMod then both damageMods will be added to the inflicted damage.
 
 ## Others
 * system.other.maxDex
