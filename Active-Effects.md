@@ -28,7 +28,7 @@ This AE will only be applied if the Item (or Ammo) being used for the attack has
 This AE will only be applied if the target has one of these defence traits (e.g. `supernaturalEvil`) on equipped armour, a perk, special ability, or rollable special ability (see `CONFIG.torgeternity.defenseTraits` for the full list of traits which are considered to be defense traits).
 
 ### Defend Against Trait
-This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor, only if the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work, see below.)
+This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor **only if** the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work, see below.)
 
 ## Chat Card
 
