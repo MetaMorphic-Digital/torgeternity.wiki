@@ -19,7 +19,7 @@ This effect will NOT affect the original Actor in any way - it will only perform
 _(**Apply Effect to Actor** should be unticked on the **Details** tab of the Active Effect to get them working properly.)_
 
 ### Transfer To
-By default this will be "Target", but it can be set to "Actor" to enable the effects to be set on the Actor initiating the test.
+By default this will be "Target", but it can be set to "Actor" to enable the effects to be set on the Actor initiating the test (e.g. the Shield spell).
 
 ### Apply If Attack Trait
 This AE will only be applied if the Item (or Ammo) being used for the attack has one of these traits. (If this AE is marked to be transferred, then this setting is transferred to the target rather than being applied to the original test).
