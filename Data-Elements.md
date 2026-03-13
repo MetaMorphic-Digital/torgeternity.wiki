@@ -107,6 +107,7 @@ willpower<br>
 </details>
 
 ## Damage
+When an Item (weapon/power) is used for an attack, the following four attribute keys can be used to modify the test specifically:
 * test.damage
 * test.weaponAP
 * test.wounds
