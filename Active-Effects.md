@@ -12,7 +12,7 @@ The following settings will apply when the Actor or Item (e.g. weapon or spell, 
 This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off. (e.g. Double Tap)
 
 ### Transfer on Outcome
-When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure) a "+Effect" button will appear in the chat card. Pressing the "+Effect" button will transfer this AE to the actor specified by the "Transfer To" field (usually "Target").
+When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure) a `+Effect` button will appear in the chat card. Pressing the `+Effect` button will transfer this AE to the actor specified by the "Transfer To" field (usually "Target").
 
 This effect will NOT affect the original Actor in any way - it will only perform its work after it has been transferred.
 
