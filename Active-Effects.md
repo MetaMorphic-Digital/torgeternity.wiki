@@ -16,6 +16,8 @@ When the test has a particular outcome (mishap, failure, standard, good, outstan
 
 This effect will NOT affect the original Actor in any way - it will only perform its work after it has been transferred.
 
+_(`Transfer Effect to Actor` should be unticked on the *Details* tab of the Active Effect to get them working properly.)_
+
 ### Transfer To
 By default this will be "Target", but it can be set to "Actor" to enable the effects to be set on the Actor initiating the test.
 
