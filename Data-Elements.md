@@ -7,10 +7,9 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.attributes.spirit.value
 * system.attributes.strength.value
 
-### For all attributes you can set Favored to 'true' (example)
-* system.attributes.mind.damageMod
-* system.attributes.mind.isFav
-* (works with each attributes, adding `.isFav`)
+### Other fields on attributes and skills
+* system.attributes.`attribute`.damageMod
+* system.attributes.`attribute`.isFav
 
 ## Defenses
 * system.defenses.dodge.mod
@@ -54,16 +53,16 @@ _(These are actually redundant now, since their behavior can be replicated by se
 * system.wounds.max
 
 ## Skills (modified for computation with modified attributes)
-* system.skills.[yourSkillHere].adds
-* system.skills.[yourSkillHere].damageMod
-* system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
+* system.skills.`yourSkillHere`.adds
+* system.skills.`yourSkillHere`.damageMod
+* system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
-   - system.skills.(skillname).unskilledUse
+   - system.skills.`skillname`.unskilledUse
    - Change mode: Override
    - Effect value: true
 
 <details>
-<summary><h2> Full [yourSkillHere]-List</h2></summary>
+<summary><h2> Full `yourSkillHere` List</h2></summary>
 airVehicles<br>
 alteration<br>
 apportation<br>
@@ -113,7 +112,7 @@ When an Item (weapon/power) is used for an attack, the following four attribute 
 * test.wounds
 * test.shock
 
-`.damageMod` can be applied to any attribute or skill to add an additional amount of damage when a particular attribute or skill is used in a damaging attack (either weapon or power). If both a skill and its attribute has a damageMod, then both damageMods will be added to the inflicted damage.
+`.damageMod` can be applied to any attribute or skill to add an additional amount of damage when a particular attribute or skill is used in a damaging attack (either weapon or power). If both a skill and its attribute have a damageMod then both damageMods will be added to the inflicted damage.
 
 ## Others
 * system.other.maxDex
