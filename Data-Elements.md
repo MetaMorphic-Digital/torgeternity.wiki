@@ -8,6 +8,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.attributes.strength.value
 
 ### For all attributes you can set Favored to 'true' (example)
+* system.attributes.mind.damageMod
 * system.attributes.mind.isFav
 * (works with each attributes, adding `.isFav`)
 
@@ -41,7 +42,7 @@ The following Armor/Defense on the target apply when the Item being used for the
 * system.defenses.damageTraits.lightningArmor
 * system.defenses.damageTraits.lightningDefense
 
-_(These are actually redundant now, since their behavior can be replicated by setting the "Defend Against Trait" field of an Active Effect to the corresponding damage trait.)
+_(These are actually redundant now, since their behavior can be replicated by setting the "Defend Against Trait" field of an Active Effect to the corresponding damage trait.)_
 
 ## Move
 * system.other.moveMod
@@ -52,15 +53,9 @@ _(These are actually redundant now, since their behavior can be replicated by se
 * system.shock.max
 * system.wounds.max
 
-## Damage
-* system.unarmed.damageMod (only for the hardcoded unarmed attack)
-* test.damage
-* test.weaponAP
-* test.wounds
-* test.shock
-
 ## Skills (modified for computation with modified attributes)
 * system.skills.[yourSkillHere].adds
+* system.skills.[yourSkillHere].damageMod
 * system.skills.[yourSkillHere].isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
    - system.skills.(skillname).unskilledUse
@@ -110,6 +105,14 @@ unarmedCombat<br>
 waterVehicles<br>
 willpower<br>
 </details>
+
+## Damage
+* test.damage
+* test.weaponAP
+* test.wounds
+* test.shock
+
+`.damageMod` can be applied to any attribute or skill to add an additional amount of damage when a particular attribute or skill is used in a damaging attack (either weapon or power). If both a skill and its attribute has a damageMod, then both damageMods will be added to the inflicted damage.
 
 ## Others
 * system.other.maxDex
