@@ -1,6 +1,6 @@
 The following stats are modifiable through the [[Active Effects]] tabs for items and actors:
 
-## Attributes (after 3.8.0)
+## Attributes
 * system.attributes.charisma.value
 * system.attributes.dexterity.value
 * system.attributes.mind.value
