@@ -63,7 +63,7 @@ _(These are actually redundant now, since their behavior can be replicated by se
 
 <details>
 <summary><h2> Full `yourSkillHere` List</h2></summary>
-<div style="column-count:3">
+<div style="column-count: 3">
 airVehicles<br>
 alteration<br>
 apportation<br>
@@ -74,6 +74,7 @@ divination<br>
 dodge<br>
 energyWeapons<br>
 energyWeapons<br>
+
 evidenceAnalysis<br>
 faith<br>
 find<br>
@@ -90,6 +91,7 @@ meleeWeapons<br>
 missileWeapons<br>
 persuasion<br>
 precognition<br>
+
 profession<br>
 reality<br>
 scholar<br>
@@ -103,7 +105,7 @@ tracking<br>
 trick<br>
 unarmedCombat<br>
 waterVehicles<br>
-willpower<br>
+willpower
 </div>
 </details>
 
