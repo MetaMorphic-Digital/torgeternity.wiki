@@ -21,6 +21,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.trick.mod
 * (13.28+) system.defenses.all.mod _(applies to all 7 .mod values above)_
 * (13.28+) system.defenses.physical.mod _(applies to dodge, meleeWeapons and unarmedCombat)_
+* (13.28+) system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
 
