@@ -36,6 +36,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 
 ## Skills (modified for computation with modified attributes)
 * system.skills.`yourSkillHere`.adds
+* system.skills.`yourSkillHere`.mod  _(for when the modification does not change the adds)_
 * system.skills.`yourSkillHere`.damageMod
 * system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
