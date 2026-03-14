@@ -68,7 +68,7 @@ When the `{type}Damage` attribute is on an Item used in a test, the defender wil
 
 The value of Armor/Defense need to be set on the defending Actor by an AE, modifying the property `defenses.damageTraits.{type}Armor` or `defenses.damageTraits.{type}Defense`
 
-_Since 13.27.0 these are deprecated and should be replaced by creating an AE with `Defend Against Trait` to the corresponding damage and the changes modify `system.defense.armor` or `system.defense.toughness` (with 'Apply Effect to Actor' ticked)._
+_Since 13.27.0 these are deprecated and should be replaced by creating an AE with `Defend Against Trait` to the corresponding damage and the changes modify `system.defenses.armor` or `system.defenses.toughness` (with 'Apply Effect to Actor' ticked)._
 
 ### fullBody, torso
 These two traits could affect the amount of cover shown in the Test Check dialog.
