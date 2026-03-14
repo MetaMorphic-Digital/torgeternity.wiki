@@ -22,27 +22,6 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.toughness
 * system.defenses.armor
 
-### Armor/Defense against specific types of damage
-
-The following Armor/Defense on the target apply when the Item being used for the attack has the corresponding "X Damage" trait.
-
-**xxxArmor** adds to the Armor rating of the defender.
-
-**xxxDefense** adds to the defense of the defender.
-
-* system.defenses.damageTraits.energyArmor
-* system.defenses.damageTraits.energyDefense
-* system.defenses.damageTraits.fireArmor
-* system.defenses.damageTraits.fireDefense
-* system.defenses.damageTraits.forceArmor
-* system.defenses.damageTraits.forceDefense
-* system.defenses.damageTraits.iceArmor
-* system.defenses.damageTraits.iceDefense
-* system.defenses.damageTraits.lightningArmor
-* system.defenses.damageTraits.lightningDefense
-
-_(These are actually redundant now, since their behavior can be replicated by setting the "Defend Against Trait" field of an Active Effect to the corresponding damage trait.)_
-
 ## Move
 * system.other.moveMod
 * system.other.runMod
@@ -131,3 +110,24 @@ When an Item (weapon/power) is used for an attack, the following four attribute 
 * system.maneuver
 * system.toughness (on or after 3.7.0, it's system.other.toughness)
 * system.armor
+
+### _(Deprecated)_ Armor/Defense against specific types of damage
+
+The following Armor/Defense on the target apply when the Item being used for the attack has the corresponding "X Damage" trait.
+
+**xxxArmor** adds to the Armor rating of the defender.
+
+**xxxDefense** adds to the defense of the defender.
+
+* system.defenses.damageTraits.energyArmor
+* system.defenses.damageTraits.energyDefense
+* system.defenses.damageTraits.fireArmor
+* system.defenses.damageTraits.fireDefense
+* system.defenses.damageTraits.forceArmor
+* system.defenses.damageTraits.forceDefense
+* system.defenses.damageTraits.iceArmor
+* system.defenses.damageTraits.iceDefense
+* system.defenses.damageTraits.lightningArmor
+* system.defenses.damageTraits.lightningDefense
+
+_(These are actually redundant now, since their behavior can be replicated by setting the "Defend Against Trait" field of an Active Effect to the corresponding damage trait.)_
