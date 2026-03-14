@@ -63,10 +63,12 @@ bulky, reload, blackPowder, shotgun, pistol, carbine
 
 ## Defense traits
 
-### {energy|fire|force|ice|lightning}Armor/Defense
+### {energy|fire|force|ice|lightning}Armor/Defense _(deprecated)_
 When the `{type}Damage` attribute is on an Item used in a test, the defender will be checked for the corresponding `{type}Armor` and `{type}Defense` to modify the results of the test.
 
 The value of Armor/Defense need to be set on the defending Actor by an AE, modifying the property `defenses.damageTraits.{type}Armor` or `defenses.damageTraits.{type}Defense`
+
+_Since 13.27.0 these are deprecated and should be replaced by creating an AE with `Defend Against Trait` to the corresponding damage and the changes modify `system.defense.armor` or `system.defense.toughness` (with 'Apply Effect to Actor' ticked)._
 
 ### fullBody, torso
 These two traits could affect the amount of cover shown in the Test Check dialog.
