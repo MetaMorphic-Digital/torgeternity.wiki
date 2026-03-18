@@ -37,6 +37,12 @@ This AE will only be applied if the target has one of these defence traits (e.g.
 ### Defend Against Trait
 This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor **only if** the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work, see below.)
 
+####
+
+If more than one of the "Apply If" and "Defend Against" has traits set, then ALL of those must match the details of the test. (Separate AE should be used if you want only one to match.)
+
+An additional ANY/ALL field specifies whether one or more, or ALL, of the traits must match with the list for each individual field.
+
 ## Chat Card
 
 ### `+Effects` button
