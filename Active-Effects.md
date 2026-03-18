@@ -72,5 +72,5 @@ The following special attribute keys can be used to affect any attack test (and 
 - `Transfer on Outcome` set to `Standard Success` (or Good or Outstanding, depending on the changes)
 - `Transfer To` set to `Target`
 - `Defend Against Trait` set to `Supernatural Evil`
-- The Changes tab should have the key `system.defense.all.mod` with  mode `Add` and Value `1`.
+- The Changes tab should have the key `system.defenses.all.mod` with  mode `Add` and Value `1`.
 - _See the spell on the Renegade Priest archetype shipped with the game system._
