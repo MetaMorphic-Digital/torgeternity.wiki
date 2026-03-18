@@ -11,10 +11,17 @@ The following settings will apply when the Actor or Item (e.g. weapon or spell, 
 ### Display as Combat Toggle
 This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off. (e.g. Double Tap)
 
+### Apply on Outcome
+These changes will be applied directly to the test if the test has the indicated outcome. This is primarily for setting `test.damage` or `test.weaponAP` to affect the final damage inflicted.
+
+_(Mutually exclusive with "Transfer on Outcome" below)_
+
 ### Transfer on Outcome
 When the test has a particular outcome (mishap, failure, standard, good, outstanding, any success, any failure) a `+Effect` button will appear in the chat card. Pressing the `+Effect` button will transfer this AE to the actor specified by the "Transfer To" field (usually "Target").
 
 This effect will NOT affect the original Actor in any way - it will only perform its work after it has been transferred.
+
+_(Mutually exclusive with "Apply on Outcome" above)_
 
 _(**Apply Effect to Actor** should be unticked on the **Details** tab of the Active Effect to get them working properly.)_
 
