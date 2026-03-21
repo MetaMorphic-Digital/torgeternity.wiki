@@ -16,7 +16,7 @@ If a bestowed item bestows other items, then those will also be added (and so on
 
 Bestowed item details are copied when the item is dragged onto the parent (bestowing) Item. Thus if you make changes to the child Item you will need to replace the copy on the bestowing item.
 
-There is a specific restriction for Race Items that the only type of Perks it will accept are racial perks (other types of Item are allowed without restriction).
+There is a specific restriction for **Race** Items that the only type of Perks it will accept are racial perks (other types of Item are allowed without restriction).
 
 (Note: bestowed items are stored on the actual bestowing item, so there's no possibility of creating infinite loops.)
 
