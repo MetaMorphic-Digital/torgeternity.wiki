@@ -38,7 +38,7 @@ Any calculated wounds is ignored (e.g. Taser weapon).
 ### dazing
 If at least one wound is inflicted in an attack, one of the wounds is converted into 3 shock.
 
-### {energy|fire|force|ice|lightning}Damage
+### {energy|fire|force|ice|lightning|psychic}Damage
 Indicates that all the damage inflicted by this item is of the specified type (for use with `{type}Defense` and `{type}Armor` defensive traits).
 
 ### lowestArmor, ignoresArmor _(no automation)_
