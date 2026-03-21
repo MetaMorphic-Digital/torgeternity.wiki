@@ -73,5 +73,6 @@ _Since 13.27.0 these are deprecated and should be replaced by creating an AE wit
 ### fullBody, torso
 These two traits could affect the amount of cover shown in the Test Check dialog.
 
-### supernaturalEvil
-This trait can be be set on Items (e.g. Undead Perk) attached to threats to indicate that they are Supernatural Evil (AEs can then trigger based on this trait being present on the target by setting the AE's `Apply if Defend Trait` field to this trait).
+### supernaturalEvil, mindless
+These traits can be be set on Items attached to threats to indicate that they are Supernatural Evil (AEs can then trigger based on this trait being present on the target by setting the AE's `Apply if Defend Trait` field to this trait).
+- e.g. supernatural evil on the Undead perk, or mindless on the Mindless perk
