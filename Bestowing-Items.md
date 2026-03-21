@@ -1,4 +1,4 @@
-_(Torg Eternity 13.30.0 onwards)_
+_(System 13.30.0 onwards)_
 
 Any type of Item (not just race) can bestow a set of child Items to an Actor.
 
