@@ -4,6 +4,8 @@ Active Effects (AE) remain on the Item, so editing the AE from an Actor will act
 
 The list of effects on an Actor identifies the source of the AE (either showing the name of the Item, or "none").
 
+Active Effects on disabled items (such as those with a strikethrough name due to being disconnected) are not applied to any tests or actors.
+
 ## Torg Specific Settings
 
 The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
