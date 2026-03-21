@@ -10,6 +10,8 @@ When the bestowing Item is deleted from the Actor, all items bestowed by that It
 
 The bestowed items can't be manually deleted from the Actor.
 
+Once a bestowing Item has been dropped onto an Actor, the list of bestowed items can not be changed on the Item. You will have to delete the version currently on the Actor and replace it with a modified version.
+
 If a bestowed item bestows other items, then those will also be added (and so on).
 0 Bestowed item details are copied when the item is dragged onto the parent (bestowing) Item. Thus if you make changes to the child Item you will need to replace the copy on the bestowing item.
 
