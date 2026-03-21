@@ -63,6 +63,7 @@ The following special attribute keys can be used to affect any attack test (and 
 - `test.weaponAP` (number) will modify the AP of the Item with this AE.
 - `test.shock` (number) will modify the amount of shock inflicted (after the damage has been converted to wounds/shock).
 - `test.wounds` (number) will modify the number of wounds inflicted (after the damage has been converted to wounds/shock).
+- `system.extraTraits` (string) will add the named trait to the actor (the value is a key from `CONFIG.torgeternity.allItemTraits`)
 
 ## Examples
 
