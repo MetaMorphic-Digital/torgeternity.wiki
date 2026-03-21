@@ -37,6 +37,10 @@ This AE will only be applied if the target has one of these defence traits (e.g.
 ### Defend Against Trait
 This AE will be applied to a test being made by ANOTHER actor which is targeting THIS actor **only if** the targeting actor (the attacker) has an attack trait or a defense trait which matches one of the traits provided in this field. (This is how to get 'Ward Enemy' to work, see below.)
 
+### Item to Bestow
+
+Primarily for use with the Apply/Transfer on Outcome. This field allows you to specify an Item (of any type) that will be added to the target Actor when the effect is transferred to that Actor - the Item will only remain on the Actor while the Active Effect is on the Actor (when the Active Effect is deleted from the actor then the item will also be deleted). (See [[Bestowing Items]] for further information.)
+
 ####
 
 If more than one of the "Apply If" and "Defend Against" has traits set, then ALL of those must match the details of the test. (Separate AE should be used if you want only one to match.)
