@@ -43,12 +43,12 @@ Primarily for use with the Apply/Transfer on Outcome. This field allows you to s
 
 #### Comparison test for  the "Apply If" and "Defend Against" fields.
 
-For each individual field, the comparison specifies how the traits within that field must match the target:
-- "ANY" which means that one or more of the traits in the field must match the target.
-- "ALL" then all the traits must be on the target.
-- "NONE" then none of the traits can be on the target for it to be affected.
+For each individual field, the comparison specifies how the traits within that field must match the attacker/target:
+- **ANY** - which means that one or more of the traits in the field must match the attacker/target.
+- **ALL** - then all the traits must be on the attacker/target.
+- **NONE** - then none of the traits can be on the target for it to be affected.
 
-In all cases, if you fill in more than one of the "Apply If" and "Defend Against" fields then ALL of those fields must be satisfied for the Active Effect to affect the target.
+In all cases, if you fill in more than one of the "Apply If" and "Defend Against" fields then ALL of those fields must be satisfied for the Active Effect to apply to the test.
 
 ## Chat Card
 
