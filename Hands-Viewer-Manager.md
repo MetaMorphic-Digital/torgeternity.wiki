@@ -1,3 +1,5 @@
+_(System Version 13.29.0+)_
+
 Torg Eternity provides a Hands Manager window, openable by SHIFT-H (or from the Torg Toolbar).
 
 Your own player hand is highlighted in the list of hands (not for the GM).
