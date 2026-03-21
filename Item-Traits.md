@@ -39,7 +39,7 @@ Any calculated wounds is ignored (e.g. Taser weapon).
 If at least one wound is inflicted in an attack, one of the wounds is converted into 3 shock.
 
 ### {energy|fire|force|ice|lightning|psychic}Damage
-Indicates that all the damage inflicted by this item is of the specified type (for use with `{type}Defense` and `{type}Armor` defensive traits).
+Indicates that all the damage inflicted by this item is of the specified type (for use with Active Effects to modify an attack based on the type of damage).
 
 ### lowestArmor, ignoresArmor _(no automation)_
 
