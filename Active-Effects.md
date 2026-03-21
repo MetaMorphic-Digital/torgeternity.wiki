@@ -41,11 +41,14 @@ This AE will be applied to a test being made by ANOTHER actor which is targeting
 
 Primarily for use with the Apply/Transfer on Outcome. This field allows you to specify an Item (of any type) that will be added to the target Actor when the effect is transferred to that Actor - the Item will only remain on the Actor while the Active Effect is on the Actor (when the Active Effect is deleted from the actor then the item will also be deleted). (See [[Bestowing Items]] for further information.)
 
-####
+#### Comparison test for  the "Apply If" and "Defend Against" fields.
 
-If more than one of the "Apply If" and "Defend Against" has traits set, then ALL of those must match the details of the test. (Separate AE should be used if you want only one to match.)
+For each individual field, the comparison specifies how the traits within that field must match the target:
+- "ANY" which means that one or more of the traits in the field must match the target.
+- "ALL" then all the traits must be on the target.
+- "NONE" then none of the traits can be on the target for it to be affected.
 
-An additional ANY/ALL field specifies whether one or more, or ALL, of the traits must match with the list for each individual field.
+In all cases, if you fill in more than one of the "Apply If" and "Defend Against" fields then ALL of those fields must be satisfied for the Active Effect to affect the target.
 
 ## Chat Card
 
