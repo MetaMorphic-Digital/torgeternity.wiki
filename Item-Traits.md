@@ -41,7 +41,10 @@ If at least one wound is inflicted in an attack, one of the wounds is converted 
 ### {energy|fire|force|ice|lightning|psychic}Damage
 Indicates that all the damage inflicted by this item is of the specified type (for use with Active Effects to modify an attack based on the type of damage).
 
-### lowestArmor, ignoresArmor _(no automation)_
+### lowestArmor
+Ignores any armour items on the target unless that armour has the `fullBody` trait.
+
+### ignoresArmor _(no automation)_
 
 ## Melee traits
 
@@ -76,3 +79,14 @@ These two traits could affect the amount of cover shown in the Test Check dialog
 ### supernaturalEvil, mindless
 These traits can be be set on Items attached to threats to indicate that they are Supernatural Evil (AEs can then trigger based on this trait being present on the target by setting the AE's `Apply if Defend Trait` field to this trait).
 - e.g. supernatural evil on the Undead perk, or mindless on the Mindless perk
+
+## Other Traits
+### attunable
+Only a limited number of items with the `attunable` trait can be equipped at the same time (defined by `system.maxAttunable` on each actor, default to 1).
+### artifact, holy, sacred
+Only 1 item with each of these traits can be **carried** at a time.  (see `CONFIG.torgeternity.itemUniqueness` to change the limit).
+### implement
+Only 1 item with this trait can be **equipped** at a time.  (see `CONFIG.torgeternity.itemUniqueness` to change the limit).
+### arcane
+### enchanted
+### consumable
