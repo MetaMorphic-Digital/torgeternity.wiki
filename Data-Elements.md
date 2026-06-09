@@ -7,9 +7,10 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.attributes.spirit.value
 * system.attributes.strength.value
 
-### Other fields on attributes and skills
+### Other fields on attributes
 * system.attributes.`attributeName`.damageMod
 * system.attributes.`attributeName`.isFav
+* system.attributes.`attributeName`.noReroll20   _(prevents rerolls on a 20 regardless of adds)_
 
 ## Defenses
 * system.defenses.dodge.mod
@@ -19,9 +20,9 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.maneuver.mod
 * system.defenses.taunt.mod
 * system.defenses.trick.mod
-* (13.28+) system.defenses.all.mod _(applies to all 7 .mod values above)_
-* (13.28+) system.defenses.physical.mod _(applies to dodge, meleeWeapons and unarmedCombat)_
-* (13.28+) system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
+* system.defenses.all.mod _(applies to all 7 .mod values above)_
+* system.defenses.physical.mod _(applies to dodge, meleeWeapons and unarmedCombat)_
+* system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
 
@@ -38,6 +39,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.skills.`yourSkillHere`.adds
 * system.skills.`yourSkillHere`.mod  _(for when the modification does not change the adds)_
 * system.skills.`yourSkillHere`.damageMod
+* system.skills.`yourSkillHere`.noReroll20   _(prevents rerolls on a 20 regardless of adds)_
 * system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
    - system.skills.`skillname`.unskilledUse
@@ -107,6 +109,7 @@ When an Item (weapon/power) is used for an attack, the following four attribute 
 * system.axioms.tech
 * system.other.possibilities.perAct  (the number of possibilities received at the start of each act)
 * system.targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
+* system.testOverride.<testType>.<field>  (override specific fields in a test before the dialog is displayed)
 
 ## For vehicle
 * system.passengers
