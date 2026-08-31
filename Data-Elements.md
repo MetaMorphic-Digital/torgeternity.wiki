@@ -25,8 +25,8 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
-* system.defenses.shock.mod  (whenever you receive at least 1 shock, ADD this value to the amount of shock taken, to a minimum of 0)
-* system.defenses.wounds.mod (whenever you receive at least 1 wound, ADD this value to the amount of wounds taken, to a minimum of 0)
+* system.defenses.shock.mod  _(on taking shock, ADD this value to the amount of shock taken, to a minimum of 0)_
+* system.defenses.wounds.mod _(on taking wounds, ADD this value to the amount of wounds taken, to a minimum of 0)_
 
 ## Move
 * system.other.moveMod
