@@ -110,15 +110,15 @@ When an Item (weapon/power) is used for an attack, the following four attribute 
 * system.axioms.social
 * system.axioms.spirit
 * system.axioms.tech
-* system.other.possibilities.perAct  (the number of possibilities received at the start of each act)
-* system.targetModifiers.darkness   (e.g. set to add 4 to emulate Darkvision)
-* system.testOverride.<testType>.<field>  (override specific fields in a test before the dialog is displayed)
+* system.other.possibilities.perAct  _(the number of possibilities received at the start of each act)_
+* system.targetModifiers.darkness   _(e.g. set to add 4 to emulate Darkvision)_
+* system.testOverride.<testType>.<field>  _(override specific fields in a test before the dialog is displayed)_
 
 ## For vehicle
 * system.passengers
 * system.topSpeed.kph
 * system.maneuver
-* system.toughness (on or after 3.7.0, it's system.other.toughness)
+* system.toughness _(on or after 3.7.0, it's system.other.toughness)_
 * system.armor
 
 ### _(Deprecated)_ Armor/Defense against specific types of damage
