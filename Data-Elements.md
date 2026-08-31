@@ -25,6 +25,8 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
+* system.defenses.shock.mod  (whenever you receive at least 1 shock, ADD this value to the amount of shock taken, to a minimum of 0)
+* system.defenses.wounds.mod (whenever you receive at least 1 wound, ADD this value to the amount of wounds taken, to a minimum of 0)
 
 ## Move
 * system.other.moveMod
@@ -39,6 +41,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.skills.`yourSkillHere`.adds
 * system.skills.`yourSkillHere`.mod  _(for when the modification does not change the adds)_
 * system.skills.`yourSkillHere`.damageMod
+* system.skills.`yourSkillHere`.baseAttribute
 * system.skills.`yourSkillHere`.noReroll20   _(prevents rerolls on a 20 regardless of adds)_
 * system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
  - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
