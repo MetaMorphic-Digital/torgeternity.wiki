@@ -43,11 +43,8 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.skills.`yourSkillHere`.damageMod
 * system.skills.`yourSkillHere`.baseAttribute
 * system.skills.`yourSkillHere`.noReroll20   _(prevents rerolls on a 20 regardless of adds)_
-* system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored. Mind the lower case! _"True"_ will not work!)
- - If you do have a skill that isn't allowed to roll unless it's learned, add an additional line with: 
-   - system.skills.`skillname`.unskilledUse
-   - Change mode: Override
-   - Effect value: true
+* system.skills.`yourSkillHere`.isFav (Override to _false_ for not favored and _true_ for favored)
+* system.skills.`yourSkillHere`.unskilledUse
 
 <details>
 <summary><h2> Full `yourSkillHere` List</h2></summary>
