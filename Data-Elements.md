@@ -25,8 +25,10 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
-* system.defenses.shock.mod  _(on taking shock, ADD this value to the amount of shock taken)_
-* system.defenses.wounds.mod _(on taking wounds, ADD this value to the amount of wounds taken)_
+
+The following two modify the shock/wounds actually inflicted when this type of damage is received by the Actor. The `mod` value is ADDED to the amount taken, so use the "SUBTRACT" option if you want to reduce the amount of shock/wounds taken.
+* system.defenses.shock.mod
+* system.defenses.wounds.mod
 
 ## Move
 * system.other.moveMod
