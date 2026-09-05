@@ -21,6 +21,8 @@ More complex tests can be created by specifying all the parameters required by t
 
 Note that `unskilledUse=true` can be used to allow a skill check to be performed for a skill which would not normally be allowed when unskilled (e.g. Kinesis).
 
+For custom skills, the slugified version of the custom skill name can be used.
+
 # @Buff[...]
 A specific set of temporary modifiers can be specified which will applied to the actors as an active effect (with an optional duration):
 
