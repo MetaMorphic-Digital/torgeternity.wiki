@@ -30,7 +30,7 @@ When a bonus die is rolled, the trademark rule is applied.
 On a miss, an additional message and a **Vulnerable** button are added to the chat card. (The vulnerable button will affect the attacker.)
 
 ### ignoreShock
-Any calculated shock is ignored (e.g. Relentless threats).
+Any calculated shock is ignored (e.g. Relentless threats), including from Fatigue.
 
 ### ignoreWounds
 Any calculated wounds is ignored (e.g. Taser weapon).
