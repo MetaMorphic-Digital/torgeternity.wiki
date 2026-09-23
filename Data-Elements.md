@@ -93,7 +93,7 @@ waterVehicles<br>
 willpower
 </details>
 
-For custom skills, `yourskillhere` is the slugified version of the skill name (which is displayed in the custom skill dialog).
+For custom skills, `yourskillhere` is the slugified version of the skill name (which is displayed in the custom skill edit dialog).
 
 ## Damage
 When an Item (weapon/power) is used for an attack, the following four attribute keys can be used to modify the test specifically:
