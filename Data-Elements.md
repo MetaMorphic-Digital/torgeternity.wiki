@@ -25,6 +25,7 @@ The following stats are modifiable through the [[Active Effects]] tabs for items
 * system.defenses.interaction.mod _(applies to intimidation, maneuver, taunt, trick)_
 * system.defenses.toughness
 * system.defenses.armor
+* system.defenses.soak.shock _(number; if present then a SOAK can be done by paying this amount of shock instead of a possibility)
 
 The following two modify the shock/wounds actually inflicted when this type of damage is received by the Actor. The `mod` value is ADDED to the amount taken, so use the "SUBTRACT" option if you want to reduce the amount of shock/wounds taken.
 * system.defenses.shock.mod
@@ -92,7 +93,7 @@ waterVehicles<br>
 willpower
 </details>
 
-For custom skills, `yourskillhere` is the slugified version of the skill name.
+For custom skills, `yourskillhere` is the slugified version of the skill name (which is displayed in the custom skill dialog).
 
 ## Damage
 When an Item (weapon/power) is used for an attack, the following four attribute keys can be used to modify the test specifically:
