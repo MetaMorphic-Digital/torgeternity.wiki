@@ -46,5 +46,5 @@ It needs to prompt user as to which Actor to help and then pass that request to 
 ## Macro Support
 Each card can have a Macro associated with it (in each card's config window), which will be invoked when the card is played or discarded. The macro is passed the following parameters:
 - `actor` - the Actor which played the card.
-- `operation` - the operation that occurred, currently 'play' or 'discard` (in the future, this might also include `draw`, `pass`, etc.)
+- `operation` - the operation that occurred, currently `play` or `discard` (in the future, this might also include `draw`, `pass`, etc.)
 - `card` - the Card which triggered the macro.
