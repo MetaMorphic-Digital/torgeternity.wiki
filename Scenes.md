@@ -5,7 +5,7 @@ Hovering over a cosm icon in the scene nav panel will show the cosm card for tha
 ## Scene Config Dialog
 Torg Eternity adds an additional tab to core Foundry's [scenes](https://foundryvtt.com/article/scenes/) config dialog.
 
-<img width="563" height="200" alt="image" src="https://github.com/user-attachments/assets/547a8a9b-04bf-4f33-9ab3-7278302f92f0" />
+<img width="596" height="378" alt="image" src="https://github.com/user-attachments/assets/0376dea7-3734-49e6-bd53-dd28d8c68391" />
 
 The "Cosm" tab is used to configure the cosms which are relevant to the zone represented by this zone.
 
