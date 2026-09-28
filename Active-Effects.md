@@ -56,7 +56,7 @@ For each individual field, the comparison specifies how the traits within that f
 
 In all cases, if you fill in more than one of the "Apply If" and "Defend Against" fields then ALL of those fields must be satisfied for the Active Effect to apply to the test.
 
-### Auras
+## Auras
 
 An Active Effect can be set up as an aura by specifying a radius of the aura (in metres). The visibility of the aura (and its colour tint) can be specified as part of the aura.
 
