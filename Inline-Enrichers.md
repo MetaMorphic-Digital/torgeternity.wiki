@@ -58,7 +58,7 @@ This version inflicts X shock and Y wounds to each selected token (either shock 
 
 `@Damage[shock=X|wounds=Y]`
 ## Damage
-This version applies a certain amount of damage to the target, applying relevant modifiers before converting the result into the appropriate amount of shock and/or wounds.
+This version applies a certain amount of damage to the target, applying relevant modifiers before converting the result into the appropriate amount of shock and/or wounds based on the target's defenses.
 
 `@Damage[damage=X]`
 
