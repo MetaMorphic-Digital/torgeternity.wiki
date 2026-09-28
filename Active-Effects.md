@@ -8,7 +8,7 @@ The list of effects on an Actor identifies the source of the AE (either showing 
 
 Active Effects on disabled items (such as those with a strikethrough name due to being disconnected) are not applied to any tests or actors.
 
-## Torg Specific Settings
+# Torg Specific Settings
 
 The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
 
@@ -64,7 +64,7 @@ All tokens inside the aura with a matching disposition are given this Active Eff
 
 <img width="561" height="341" alt="image" src="https://github.com/user-attachments/assets/6e314451-b4a7-4221-9c53-452d43a16240" />
 
-## Chat Card
+# Chat Card
 
 ### `+Effects` button
 In a test result involving an Item with an AE that has "Transfer on Outcome" set, one or more `+Effects` buttons will appear in the test result chat card to allow the owning of the affected Actors to transfer the effects onto their Actor. The transferred AE will have the "Transfer on Outcome" field cleared, and the rest of the Torg-specific settings will then apply to the AE doing its work.
