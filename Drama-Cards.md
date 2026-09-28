@@ -58,7 +58,7 @@ When each actor of the corresponding faction **ends their turn** they will autom
 ### Stymied
 *"Everyone on this side becomes Stymied (−2 to all tests) until the end of their next turn."*
 
-When the **GM presses the button**, all members of that faction are immediately given the **Stymied** condition which will last until the end of their turn. (If the actor is already Stymied then they will become **Very Stymied**).
+When the **GM presses the button**, all members of that faction are immediately given the **Stymied** condition which will last until the end of their turn as usual. (If the actor is already Stymied then they will become **Very Stymied**).
 
 ### Surge
 *"Everyone on this side must check for Contradictions"*
