@@ -1,3 +1,8 @@
+Hovering over the name of the scene in the scene nav panel at the top of the screen will present a tooltip showing the Axioms currently active in the scene.
+
+Hovering over a cosm icon in the scene nav panel will show the cosm card for that cosm.
+
+## Scene Config Dialog
 Torg Eternity adds an additional tab to core Foundry's [scenes](https://foundryvtt.com/article/scenes/) config dialog.
 
 <img width="563" height="200" alt="image" src="https://github.com/user-attachments/assets/547a8a9b-04bf-4f33-9ab3-7278302f92f0" />
