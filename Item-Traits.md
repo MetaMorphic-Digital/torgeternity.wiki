@@ -48,8 +48,14 @@ Ignores any armour items on the target unless that armour has the `fullBody` tra
 
 ## Melee traits
 
+### nonLethal
+If a Stormknight takes too many wounds, the prompt to make a Defeat test is skipped and the Stormknight is automatically set to Unconscious (KO).
+
+### twoHanded
+When equipping this item, the item will only become equipped when marked as being in two hands.
+
 ### Other traits _(no automation)_
-nonLethal, small, quick, wounding, thrown, twoHanded
+small, quick, wounding, thrown
 
 ## Ranged Weapon traits
 
