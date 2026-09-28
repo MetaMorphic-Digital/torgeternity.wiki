@@ -58,10 +58,11 @@ In all cases, if you fill in more than one of the "Apply If" and "Defend Against
 
 ### Auras
 
-An Active Effect can be set up as an aura, so that all eligible tokens inside the aura are given this Active Effect.
+An Active Effect can be set up as an aura by specifying a radius of the aura (in metres). The visibility of the aura (and its colour tint) can be specified as part of the aura.
+
+All tokens inside the aura with a matching disposition are given this Active Effect (with the aura setting disabled).
 
 <img width="561" height="341" alt="image" src="https://github.com/user-attachments/assets/6e314451-b4a7-4221-9c53-452d43a16240" />
-
 
 ## Chat Card
 
