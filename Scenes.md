@@ -19,4 +19,4 @@ The configured cosms define the axioms which will be checked when checking for d
 
 The configured cosms also determine whether a second Possibility can be spent on a skill check, such as allowed by the **Law of Action** in the Nile Empire.  (these can be configured by changing `CONFIG.torgeternity.actionLawCosms`)
 
-The Axioms displayed in the cosm tab will be reset whenever the selected cosms are changed, but they can be manually adjusted by the GM afterwards if a non-standard set of axioms are required for the scene.
+The Axioms displayed in the cosm tab will be reset whenever the selected cosms are changed, but they can be manually adjusted by the GM afterwards if a non-standard set of axioms are required for the scene. (e.g. if they are in a cosm which isn't configured in the game system.)
