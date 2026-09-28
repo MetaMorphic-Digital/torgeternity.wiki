@@ -79,7 +79,7 @@ The following special attribute keys can be used to affect any attack test (and 
 - `test.wounds` (number) will modify the number of wounds inflicted (after the damage has been converted to wounds/shock).
 - `system.extraTraits` (string, comma-separated list) will add the named trait(s) to the actor (the value is a key from `CONFIG.torgeternity.allItemTraits`)
 
-## Examples
+# Examples
 
 `Slayer's Gun` could have an AE called "Holy Water Shells" with:
 - `Display as Combat Toggle` ticked (so the ammo can be selected on the main page of the Actor sheet)
