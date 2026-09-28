@@ -44,18 +44,25 @@ Indicates that all the damage inflicted by this item is of the specified type (f
 ### lowestArmor
 Ignores any armour items on the target unless that armour has the `fullBody` trait.
 
-### ignoresArmor _(no automation)_
+### ignoresArmor
+Any armour on the target is ignored when damage is inflicted.
 
 ## Melee traits
 
 ### nonLethal
 If a Stormknight takes too many wounds, the prompt to make a Defeat test is skipped and the Stormknight is automatically set to Unconscious (KO).
 
+### quick
+The attack is marked as Favored if ALL the targets are Stymied or Very Stymied.
+
 ### twoHanded
 When equipping this item, the item will only become equipped when marked as being in two hands.
 
+### wounding
+If a target takes any actual shock or wound damage, and the damage doesn't render the target unconscious or dead, then the target will have its Vulnerable state increased.
+
 ### Other traits _(no automation)_
-small, quick, wounding, thrown
+small, thrown
 
 ## Ranged Weapon traits
 
