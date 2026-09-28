@@ -37,6 +37,6 @@ You have the options of the following DNs (entered as case-sensitive strings):
 # Configuring a default set of items to be added to a newly created Stormknight
 Set `CONFIG.torgernity.SKdefaultItems` to an array of objects which define the uuid and optionally the quantity of each item to be added to a newly created Stormknight Actor.
 
-For example, if Item.pkBXF8U96DlGaB6u is the UUID for a currency item, the following will add that item to the SK with the quantity set to 150.
+For example, if `Item.pkBXF8U96DlGaB6u` is the UUID for a currency item, the following will add that item to the SK with the quantity set to 150.
 
 `CONFIG.torgeternity.SKdefaultItems = [{ uuid : 'Item.pkBXF8U96DlGaB6u', quantity: 150 }]`
