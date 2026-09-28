@@ -12,6 +12,8 @@ Active Effects on disabled items (such as those with a strikethrough name due to
 
 The following settings will apply when the Actor or Item (e.g. weapon or spell, or ammo on a weapon) containing the AE is used in an attack.
 
+<img width="561" height="819" alt="image" src="https://github.com/user-attachments/assets/9e313273-24eb-4eec-8a84-26190aad1331" />
+
 ### Display as Combat Toggle
 This AE is displayed on the first tab of the Actor sheet to make it easy to toggle on/off. (e.g. Double Tap)
 
@@ -53,6 +55,13 @@ For each individual field, the comparison specifies how the traits within that f
 - **NONE** - then none of the traits can be on the relevant actor for it to be affected.
 
 In all cases, if you fill in more than one of the "Apply If" and "Defend Against" fields then ALL of those fields must be satisfied for the Active Effect to apply to the test.
+
+### Auras
+
+An Active Effect can be set up as an aura, so that all eligible tokens inside the aura are given this Active Effect.
+
+<img width="561" height="341" alt="image" src="https://github.com/user-attachments/assets/6e314451-b4a7-4221-9c53-452d43a16240" />
+
 
 ## Chat Card
 
