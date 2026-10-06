@@ -21,6 +21,8 @@ The configured cosms also determine whether a second Possibility can be spent on
 
 The Axioms displayed in the cosm tab will be reset whenever the selected cosms are changed, but they can be manually adjusted by the GM afterwards if a non-standard set of axioms are required for the scene. (e.g. if they are in a cosm which isn't configured in the game system.)
 
-## Region Behaviours
+## Region Behaviors
+### Apply Active Effects (Torg)
+This behavior extends the core `Apply Active Effects` behavior to allow the tokens to be restricted to a specific disposition (Friendly, Neutral, Hostile, Secret). This behavior is used internally for effect auras.
 ### Replace Zone Axioms
-A region with this behaviour will override the scene's axioms within the region to affect all tokens which are inside the region - this might result in the Disconnect range changing on equipped items and perks.
+A region with this behavior will override the scene's axioms within the region to affect all tokens which are inside the region - this might result in the Disconnect range changing on equipped items and perks.
