@@ -99,3 +99,6 @@ The following special attribute keys can be used to affect any attack test (and 
 
 `Uncanny Dodge`:
 - `system.defenses.soak.shock` OVERRIDE `2`
+
+Increase BD on each attack:
+- `system.testOverride.attack.addBDs` ADD `2`
