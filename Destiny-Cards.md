@@ -48,3 +48,10 @@ Each card can have a Macro associated with it (in each card's config window), wh
 - `actor` - the Actor which played the card.
 - `operation` - the operation that occurred, currently `play` or `discard` (in the future, this might also include `draw`, `pass`, etc.)
 - `card` - the Card which triggered the macro.
+
+# Hand Size
+The Player Hand window has a button to automatically Refill the player's hand by drawing Destiny cards until the player's hand size is reached. The current number of destiny cards in the player's hand, and their hand size is displayed at the bottom of the hand window.
+
+The default player hand size can be changed via the global value `CONFIG.torgeternity.defaultHandSize`.
+
+A player's individual hand size can be changed by modifying the Actor's hand size attribute `system.handSize`.
