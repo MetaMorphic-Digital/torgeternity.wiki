@@ -40,6 +40,3 @@ Set `CONFIG.torgernity.SKdefaultItems` to an array of objects which define the u
 For example, if `Item.pkBXF8U96DlGaB6u` is the UUID for a currency item, the following will add that item to the SK with the quantity set to 150.
 
 `CONFIG.torgeternity.SKdefaultItems = [{ uuid : 'Item.pkBXF8U96DlGaB6u', quantity: 150 }]`
-
-# Change default hand size
-Set `CONFIG.torgeternity.defaultHandSize` to the default hand size of Stormknights (default: 4). This can be overridded by Active Effects on an individual basis by modifying the attribute `system.handSize`.
