@@ -76,13 +76,13 @@ Marks the target as Stymied (or Very Stymied if already Stymied). (e.g. Interact
 ### Vulnerable
 Marks the target as Vulnerable (or Very Vulnerable if already Vulnerable). (e.g. Interaction Attack)
 
-### Backlash1
+### Backlash
 Applies 2 shock to the attacker.
 
-### Backlash2
+### Reduced Backlash
 Applies 1 shock to the attacker.
 
-### Backlash3
+### Headache ! (Backlash3)
 Applies `stymied` to the attacker.
 
 ### Reconnect
