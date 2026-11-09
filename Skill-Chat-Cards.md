@@ -8,7 +8,9 @@ In the following, "attacker" is used to refer to the Actor performing the skill 
 
 ## Attack Buttons
 
-After the initial dice roll, various options will be made available to modify the die result:
+After the initial dice roll, various options will be made available to modify the die result.
+
+_(Note that when performing a **Multi-Action**, the Favored, Possibility, Up, Hero and Drama buttons will not appear for the 2nd and later actions of that multi-action. This is because the multi-action uses a single die total for resolving all actions. But the "+3" button remains available since different +3 cards might affect only some of the actions.)
 
 ### Draw Destiny
 Displayed when an Approved Action has been performed, to draw a destiny card for the attacker.
