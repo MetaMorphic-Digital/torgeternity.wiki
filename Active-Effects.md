@@ -102,3 +102,8 @@ The following special attribute keys can be used to affect any attack test (and 
 
 Add 2 BD on each attack:
 - `system.testOverride.attack.addBDs` ADD `2`
+
+`Realm Runner`:
+- Grants a +4 bonus on reconnect attempts
+- `system.testOverride.reconnect.other1Description` OVERRIDE `Realm Runner`
+- `system.testOverride.reconnect.other1Modifier` OVERRIDE `4`
