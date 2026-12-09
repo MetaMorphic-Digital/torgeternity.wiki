@@ -4,9 +4,9 @@ Welcome to the torgeternity wiki!
 
 [[Skill Chat Cards]] - the appearance of a skill check in the chat log.
 
-[[Drama Cards]] - used in the Combat Tracker
+[[Drama Cards & Combat Tracker]] - used in the Combat Tracker
 
-[[Destiny Cards & Combat Tracker]] - automation for some Destiny cards.
+[[Destiny Cards]] - automation for some Destiny cards.
 
 [[Item Traits]] - allows AEs to be applied more specifically.
 
