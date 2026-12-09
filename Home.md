@@ -6,7 +6,7 @@ Welcome to the torgeternity wiki!
 
 [[Drama Cards]] - used in the Combat Tracker
 
-[[Destiny Cards]] - automation for some Destiny cards.
+[[Destiny Cards & Combat Tracker]] - automation for some Destiny cards.
 
 [[Item Traits]] - allows AEs to be applied more specifically.
 
