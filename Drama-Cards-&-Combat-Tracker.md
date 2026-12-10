@@ -77,6 +77,8 @@ The game system provides the ability define a DSR Journal Page and display infor
 
 The DSR journal page provides fields to specify the maximum number of rounds in which to achieve the DSR; fields to define the title of each step as well as the skill/attribute tests needed to pass each step. Text boxes are also provided which the GM can use to provide additional information for use during play. If the ownership of the DSR journal page is set to LIMITED, then players will only see the names of the steps and the skills required to achieve each step (the text is not displayed, in case it contains any spoilers).
 
+<img width="621" height="692" alt="image" src="https://github.com/user-attachments/assets/8b184a9f-d84f-4767-ad0e-80b1394ad562" />
+
 ### Combat Tracker
 
 Once a DSR journal page is dragged onto the combat tracker, the name of the DSR as well as the name of the current step and the skill/attribute checks required to succeed at the current step are shown in the Combat Tracker for easy access by all players. Clicking on the DSR details will open up the journal page for immediate viewing (assuming that the player has at least LIMITED ownership of the journal).
