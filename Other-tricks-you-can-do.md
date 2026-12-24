@@ -1,8 +1,3 @@
-# Bestowing Items
-Each Item has an "Inheritance" tab which identifies which other items will automatically be added to the Actor when this Item is added to an Actor.
-
-This is used in the Race Items to grant race-specific items to the Actor automatically, without having to locate and add each Item individually.
-
 # Modifying drag & drop skill macros
 ### __(available from v3.7.0 onwards)__
 If you drag & drop a skill into the macro bar, you can have a quick access to this particular roll.
