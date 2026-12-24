@@ -20,6 +20,10 @@ There is a specific restriction for **Race** Items that the only type of Perks i
 
 (Note: bestowed items are stored on the actual bestowing item, so there's no possibility of creating infinite loops.)
 
+### Refresh
+
+The Refresh button in the Inheritance tab of the Item will replace the existing stored Items with the latest version from each original Item. (A reference is stored inside the inheritance to remember the original source item.)
+
 ### Active Effects
 
 An item can be added to an Active Effect (using the "Item to Bestow" field) so that when the Active Effect is transferred to the target that Item (and any items it bestows) are also bestowed onto the Actor.
