@@ -6,6 +6,8 @@ Welcome to the torgeternity wiki!
 
 [[Drama Cards & Combat Tracker]] - used in the Combat Tracker
 
+[[Bestowing Items]] - automatically add other Items to an Actor when a single Item is added.
+
 [[Destiny Cards]] - automation for some Destiny cards.
 
 [[Item Traits]] - allows AEs to be applied more specifically.
